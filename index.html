@@ -3,67 +3,99 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Divyanshi Priya | Portfolio</title>
+<title>Divyanshi Priya | All Projects Live</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
-body{background:#FFF6EC;color:#333}
-.top{text-align:center;padding:30px 16px 10px}
-.top img{width:170px;height:170px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 5px 20px rgba(255,122,0,0.25)}
-.top h1{font-size:32px;margin-top:16px}
-.top p{color:#64748B;margin-top:5px}
-.btn{display:inline-block;background:#FF7A00;color:#fff;padding:12px 28px;border-radius:25px;text-decoration:none;margin-top:16px;font-weight:bold}
+body{background:#FFF6EC}
+.top{text-align:center;padding:25px 16px;background:linear-gradient(135deg,#FF7A00,#FF9A3D);color:#fff;border-radius:0 0 30px 30px}
+.top img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid #fff}
+.top h1{margin-top:10px;font-size:30px}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;position:sticky;top:0;background:#FFF6EC;z-index:10}
+.nav button{white-space:nowrap;border:none;background:#fff;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.nav button.active{background:#FF7A00;color:#fff}
 .box{max-width:700px;margin:auto;padding:10px 16px 30px}
-h2{text-align:center;font-size:24px;margin:26px 0 14px}
-h2 span{color:#FF7A00}
-.card{background:#fff;border-radius:16px;overflow:hidden;margin-bottom:18px;box-shadow:0 3px 12px rgba(0,0,0,0.06);border:1px solid #FFE4C7}
-.card div{padding:16px;text-align:center}
-.card p{color:#64748B;font-size:14px;margin-top:6px;line-height:1.5}
-.live{display:inline-block;padding:10px 22px;border-radius:20px;text-decoration:none;margin-top:12px;font-weight:bold;color:#fff}
+.card{background:#fff;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px rgba(0,0,0,.06);text-align:center}
+.card p{color:#64748B;font-size:14px;margin-top:6px;line-height:1.6}
+input,select{width:100%;padding:12px;border-radius:12px;border:1px solid #E2E8F0;margin-bottom:10px;font-size:15px}
+.btn{background:#FF7A00;color:#fff;border:none;padding:12px 20px;border-radius:20px;font-weight:bold;cursor:pointer;width:100%}
+table{width:100%;background:#fff;border-radius:12px;overflow:hidden;border-collapse:collapse;margin-top:10px}
+th{background:#16A34A;color:#fff;padding:10px;font-size:13px;text-align:left}
+td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
+.candidate{display:flex;gap:10px;align-items:center;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:12px;margin-bottom:10px;text-align:left}
+.voteBtn{background:#16A34A;color:#fff;border:none;padding:8px 16px;border-radius:20px;font-weight:bold;cursor:pointer;margin-left:auto}
+.bar{height:10px;background:#E2E8F0;border-radius:10px;margin-top:6px;overflow:hidden}.fill{height:100%;background:#2563EB}
+.hidden{display:none}
+.list{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;text-align:left;box-shadow:0 2px 8px rgba(0,0,0,.05)}
 </style>
 </head>
 <body>
+<div class="top"><img src="me.jpeg"><h1>Divyanshi Priya</h1><p>All Projects - Live in One Place ✨</p></div>
 
-<div class="top">
-<img src="me.jpeg">
-<h1>Divyanshi Priya</h1>
-<p>divyanshipriya8 | Founder @ PadhLeBhai 📚</p>
-<a class="btn" href="https://github.com/divyanshipriya8">Follow on GitHub</a>
+<div class="nav">
+<button class="active" onclick="show('p1',this)">📚 PadhLeBhai</button>
+<button onclick="show('p2',this)">👶 Child Track</button>
+<button onclick="show('p3',this)">🌾 Krishi</button>
+<button onclick="show('p4',this)">🗳️ Voting</button>
+<button onclick="show('p5',this)">🩸 Womsar</button>
+<button onclick="show('p6',this)">🏠 Ghar Khoj</button>
+<button onclick="show('p7',this)">💼 Rojghar</button>
+<button onclick="show('p8',this)">🌿 Inventory</button>
 </div>
 
 <div class="box">
-<h2>🚀 <span>My</span> Projects - All 8</h2>
 
-<!-- PROJECT 1 -->
-<div class="card"><div style="background:#FFF1E0;font-size:35px;">📚</div><div><h3>1. PadhLeBhai</h3><p>Free Notes + Free Certificates wali website</p></div></div>
+<!-- P1 -->
+<div id="p1"><div class="card"><h2>📚 PadhLeBhai</h2><p>Free Notes + Free Certificates for Students</p><br><select><option>Class 10 - Science Notes</option><option>Class 12 - Maths Notes</option><option>BCA - DBMS Notes</option></select><button class="btn" onclick="alert('Notes Download Started!')">Download Free Notes 📥</button></div></div>
 
-<!-- PROJECT 2 -->
-<div class="card"><div style="background:#FEF3C7;font-size:35px;">👶</div><div><h3>2. Child Tracking System</h3><p>Baccho ki Safety ke liye Real-Time Location Tracking</p></div></div>
+<!-- P2 -->
+<div id="p2" class="hidden"><div class="card"><h2>👶 Child Tracking</h2><p>Real-Time Location of Your Child</p><br><div style="font-size:50px;">📍</div><p><b>Location:</b> Rohtas, Bihar - Near School</p><p><b>Status:</b> <span style="color:#16A34A;font-weight:bold;">● Safe - In School</span></p><br><button class="btn" style="background:#F59E0B" onclick="alert('Alert Sent to Parents!')">🚨 SOS Alert</button></div></div>
 
-<!-- PROJECT 3 -->
-<div class="card"><div style="background:#F0FDF4;font-size:35px;">🌾</div><div><h3>3. Krishi Mitra</h3><p>Mandi Bhav, Mausam aur Sarkari Yojna wali website</p><a class="live" style="background:#16A34A" href="https://divyanshipriya8.github.io/krishi-mitra/">View Live ↗</a></div></div>
+<!-- P3 KRISHI -->
+<div id="p3" class="hidden"><div class="card"><h2>🌾 Krishi Mitra</h2><p>World + India + State Mandi Price Compare. No Broker, Best Price!</p><select id="crop" onchange="changeCrop()"><option value="wheat">🌾 Wheat / Gehun</option><option value="rice">🍚 Rice / Dhaan</option><option value="potato">🥔 Potato / Aloo</option><option value="onion">🧅 Onion / Pyaaz</option></select><table><tr><th>Place</th><th>Price / Quintal</th></tr><tr><td>🌍 World</td><td id="world">₹2,850</td></tr><tr><td>🇮🇳 India</td><td id="india">₹2,425</td></tr><tr style="background:#DCFCE7"><td>🏆 Best State - Bihar</td><td id="best">₹2,600</td></tr></table><br><h3>👨‍🌾 Farmers Selling</h3><div class="list"><span style="font-size:32px;">👨‍🌾</span><div style="flex:1"><b>Ramesh - Rohtas</b><p style="font-size:13px;color:#64748B;">Wheat 50 Quintal - ₹2,600</p></div><button class="voteBtn" onclick="alert('Call: 98765 43210')">Call</button></div><div class="list"><span style="font-size:32px;">👩‍🌾</span><div style="flex:1"><b>Sunita - Sasaram</b><p style="font-size:13px;color:#64748B;">Onion 20 Quintal - ₹2,800</p></div><button class="voteBtn" onclick="alert('Call: 98765 43211')">Call</button></div></div></div>
 
-<!-- PROJECT 4 -->
-<div class="card"><div style="background:#EFF6FF;font-size:35px;">🗳️</div><div><h3>4. Online Voting System</h3><p>Safe aur Transparent Online Voting - Vote karo, Live Result dekho</p><a class="live" style="background:#2563EB" href="https://divyanshipriya8.github.io/online-voting/">View Live ↗</a></div></div>
-
-<!-- PROJECT 5 -->
-<div class="card"><div style="background:#FEF2F2;font-size:35px;">🩸</div><div><h3>5. Womsar - Blood & Tiffin</h3><p>Blood Donation + Tiffin Service ek saath!</p></div></div>
-
-<!-- PROJECT 6 -->
-<div class="card"><div style="background:#ECFDF5;font-size:35px;">🏠</div><div><h3>6. Ghar Khoj</h3><p>Rent pe Ghar, Room, PG dhoondhna easy! Bina Broker ke Owner se direct baat.</p></div></div>
-
-<!-- PROJECT 7 -->
-<div class="card"><div style="background:#FFF7ED;font-size:35px;">💼</div><div><h3>7. Rojghar Saraa</h3><p>Local Jobs, Part-time Jobs, Internship aur Sarkari Naukri ki jankari - sab ek jagah.</p></div></div>
-
-<!-- PROJECT 8 -->
-<div class="card"><div style="background:#FFF1E0;font-size:35px;">🌿</div><div><h3>8. Inventory Management System</h3><p>SAP Project - Inventory ko easy banane ke liye</p></div></div>
-
-<h2>🏆 <span>My</span> Certifications</h2>
-<div class="card"><img src="sapcertificate.jpeg" style="width:100%;display:block;"><div><h3>SAP S/4 HANA</h3><p>Techno India University</p></div></div>
-<div class="card"><img src="networking.jpeg" style="width:100%;display:block;"><div><h3>Networking Internship</h3><p>AICTE & EduSkills</p></div></div>
-<div class="card"><img src="junos.jpeg" style="width:100%;display:block;"><div><h3>JNCIA-Junos</h3><p>Juniper Networks</p></div></div>
-<div class="card"><img src="networkingvirtual.jpeg" style="width:100%;display:block;"><div><h3>Getting Started with Networking</h3><p>Completed 1 Nov 2023</p></div></div>
-
-<p style="text-align:center;color:#94A3B8;font-size:13px;margin-top:20px;">Made with ❤️ by Divyanshi Priya</p>
+<!-- P4 VOTING -->
+<div id="p4" class="hidden">
+<div class="card" id="loginBox"><h2>🗳️ Online Voting</h2><p>Secure Voting with OTP + Live Counting</p><br><input id="voterId" placeholder="Enter Voter ID - Eg: ABC123"><button class="btn" style="background:#2563EB" onclick="sendOTP()">Send OTP →</button><p style="font-size:12px;margin-top:8px;">Demo: Any ID works</p></div>
+<div class="card hidden" id="otpBox"><h2>📱 OTP Verification</h2><p>Demo OTP is <b style="color:#2563EB;">1234</b></p><br><input id="otpInput" placeholder="Enter OTP - 1234"><button class="btn" style="background:#2563EB" onclick="verifyOTP()">Verify & Vote →</button></div>
+<div class="hidden" id="voteBox"><div class="candidate"><span style="font-size:30px;">👨‍💼</span><div><b>Rahul Sharma</b><p style="font-size:13px;color:#64748B;">Party: Student Unity 📚</p></div><button class="voteBtn" onclick="vote('Rahul')">Vote</button></div><div class="candidate"><span style="font-size:30px;">👩‍💼</span><div><b>Priya Verma</b><p style="font-size:13px;color:#64748B;">Party: Youth Power 🌟</p></div><button class="voteBtn" onclick="vote('Priya')">Vote</button></div><div class="candidate"><span style="font-size:30px;">👨‍💼</span><div><b>Amit Kumar</b><p style="font-size:13px;color:#64748B;">Party: New India 🪷</p></div><button class="voteBtn" onclick="vote('Amit')">Vote</button></div></div>
+<div class="card hidden" id="resultBox"><h2>🎉 Vote Counted!</h2><br><div style="text-align:left;">Rahul - <span id="c1">45</span><div class="bar"><div class="fill" id="b1" style="width:45%"></div></div></div><br><div style="text-align:left;">Priya - <span id="c2">35</span><div class="bar"><div class="fill" id="b2" style="width:35%;background:#F97316"></div></div></div><br><div style="text-align:left;">Amit - <span id="c3">20</span><div class="bar"><div class="fill" id="b3" style="width:20%;background:#16A34A"></div></div></div><br><button class="btn" style="background:#16A34A" onclick="location.reload()">Vote Again</button></div>
 </div>
+
+<!-- P5 -->
+<div id="p5" class="hidden"><div class="card"><h2>🩸 Womsar - Blood & Tiffin</h2><p>Blood Donation + Tiffin Service</p><br><button class="btn" style="background:#DC2626" onclick="alert('Blood Donor Found Near You!')">Find Blood Donor 🩸</button><br><br><button class="btn" style="background:#F97316" onclick="alert('Tiffin Booked!')">Order Tiffin 🍱</button></div></div>
+
+<!-- P6 -->
+<div id="p6" class="hidden"><div class="card"><h2>🏠 Ghar Khoj</h2><p>Rent House, Room, PG - No Broker, Direct Owner</p></div><div class="list"><span style="font-size:32px;">🏡</span><div style="flex:1"><b>2 BHK - Rohtas</b><p style="font-size:13px;color:#64748B;">₹8,000 / month • Near Station</p></div><button class="voteBtn" onclick="alert('Owner: 98765 43210')">Call</button></div><div class="list"><span style="font-size:32px;">🛏️</span><div style="flex:1"><b>PG Girls - Sasaram</b><p style="font-size:13px;color:#64748B;">₹3,500 / month • Food + WiFi</p></div><button class="voteBtn" onclick="alert('Owner: 98765 43210')">Call</button></div></div>
+
+<!-- P7 -->
+<div id="p7" class="hidden"><div class="card"><h2>💼 Rojghar Saraa</h2><p>Local Jobs • Part-time • Internship • Sarkari Naukri</p></div><div class="list"><span style="font-size:32px;">🧑‍💻</span><div style="flex:1"><b>Data Entry - Work From Home</b><p style="font-size:13px;color:#64748B;">₹12,000 - ₹15,000 / month</p></div><button class="voteBtn" style="background:#EA580C" onclick="alert('Applied Successfully!')">Apply</button></div><div class="list"><span style="font-size:32px;">🏛️</span><div style="flex:1"><b>Sarkari Naukri - Bihar Police</b><p style="font-size:13px;color:#64748B;">19,900+ Posts</p></div><button class="voteBtn" style="background:#EA580C" onclick="alert('Check Official Site')">View</button></div></div>
+
+<!-- P8 -->
+<div id="p8" class="hidden"><div class="card"><h2>🌿 Inventory Management</h2><p>SAP Project - Stock Track Karo Easily</p><br><input placeholder="Search Item - Eg: Rice"><button class="btn" style="background:#059669" onclick="alert('Stock: 120 Units Available')">Check Stock</button></div></div>
+
+<p style="text-align:center;color:#94A3B8;font-size:13px;">Made with ❤️ by Divyanshi Priya</p>
+</div>
+
+<script>
+function show(id,btn){
+['p1','p2','p3','p4','p5','p6','p7','p8'].forEach(x=>document.getElementById(x).classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+window.scrollTo(0,0);
+}
+function changeCrop(){
+let c=document.getElementById('crop').value;
+let w=document.getElementById('world'),i=document.getElementById('india'),b=document.getElementById('best');
+if(c=='wheat'){w.innerText='₹2,850';i.innerText='₹2,425';b.innerText='₹2,600'}
+if(c=='rice'){w.innerText='₹3,100';i.innerText='₹2,203';b.innerText='₹2,350'}
+if(c=='potato'){w.innerText='₹1,500';i.innerText='₹1,200';b.innerText='₹1,350'}
+if(c=='onion'){w.innerText='₹3,200';i.innerText='₹2,800';b.innerText='₹3,000'}
+}
+let votes={Rahul:45,Priya:35,Amit:20};
+function sendOTP(){if(document.getElementById('voterId').value==''){alert('Enter Voter ID');return;}document.getElementById('loginBox').classList.add('hidden');document.getElementById('otpBox').classList.remove('hidden');}
+function verifyOTP(){if(document.getElementById('otpInput').value!='1234'){alert('Wrong OTP! Demo OTP is 1234');return;}document.getElementById('otpBox').classList.add('hidden');document.getElementById('voteBox').classList.remove('hidden');}
+function vote(n){votes[n]++;let t=votes.Rahul+votes.Priya+votes.Amit;document.getElementById('c1').innerText=votes.Rahul;document.getElementById('c2').innerText=votes.Priya;document.getElementById('c3').innerText=votes.Amit;document.getElementById('b1').style.width=(votes.Rahul/t*100)+'%';document.getElementById('b2').style.width=(votes.Priya/t*100)+'%';document.getElementById('b3').style.width=(votes.Amit/t*100)+'%';document.getElementById('voteBox').classList.add('hidden');document.getElementById('resultBox').classList.remove('hidden');}
+</script>
 </body>
 </html>
