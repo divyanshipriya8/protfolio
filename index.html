@@ -6,13 +6,32 @@
 <title>Divyanshi Priya | All Projects Live</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
-body{background:#FDF4FF}
+body{background:#FDF4FF;overflow-x:hidden}
+
+/* === ZOOM OUT ANIMATION === */
+@keyframes zoomOutAaye{
+  0%{transform:scale(1.6);opacity:0;filter:blur(8px)}
+  60%{transform:scale(0.95);opacity:1;filter:blur(0px)}
+  100%{transform:scale(1);opacity:1}
+}
+@keyframes zoomCard{
+  0%{transform:scale(1.4) translateY(30px);opacity:0}
+  100%{transform:scale(1) translateY(0);opacity:1}
+}
+@keyframes floatTop{
+  0%{transform:scale(1.3);opacity:0}
+  100%{transform:scale(1);opacity:1}
+}
+.top{animation:floatTop 0.8s ease}
+.card,.cert,.list,.candidate{animation:zoomCard 0.6s ease}
+.show-zoom{animation:zoomOutAaye 0.7s ease !important}
+
 .top{text-align:center;padding:25px 16px;background:linear-gradient(135deg,#7C3AED,#EC4899,#F472B6);color:#fff;border-radius:0 0 30px 30px}
 .top img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid #fff}
 .top h1{margin-top:10px;font-size:30px}
 .nav{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;position:sticky;top:0;background:#FDF4FF;z-index:10}
-.nav button{white-space:nowrap;border:none;background:#fff;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
-.nav button.active{background:#7C3AED;color:#fff}
+.nav button{white-space:nowrap;border:none;background:#fff;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08);transition:0.3s}
+.nav button.active{background:#7C3AED;color:#fff;transform:scale(1.05)}
 .box{max-width:700px;margin:auto;padding:10px 16px 30px}
 .card{background:#fff;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px rgba(0,0,0,.06);text-align:center}
 .card p{color:#64748B;font-size:14px;margin-top:6px;line-height:1.6}
@@ -81,11 +100,11 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 <div id="p11" class="hidden"><div class="card"><h2>🗄️ DBMS - Student Database</h2><p>CRUD - INSERT, SELECT, DELETE</p><br><input id="sname" placeholder="Student Name - jaise Divyanshi"><input id="sroll" placeholder="Roll No - jaise 101"><input id="scourse" placeholder="Course - jaise BCA"><button class="btn" style="background:#059669" onclick="addStudent()">Add Student ➕</button><input id="searchDB" placeholder="🔍 Search Name se..." onkeyup="searchStudent()" style="margin-top:10px;"><table><tr><th>Name</th><th>Roll</th><th>Course</th><th>Action</th></tr><tbody id="tbodyDB"></tbody></table><p id="countDB" style="font-weight:bold;margin-top:10px;"></p><p style="text-align:left;"><b>Primary Key:</b> Roll No - Har Student Alag</p></div></div>
 
 <div id="p12" class="hidden">
-<div class="card"><h2>🏆 My Certificates</h2><p>Meri Mehnat ke Certificates - Click karke dekho!</p></div>
-<div class="cert"><h3>🏅 HTML & CSS Certificate</h3><p>By Great Learning / Code With Harry</p><img src="cert1.jpeg"><button class="btn" style="background:#EC4899;margin-top:10px;" onclick="alert('Certificate Verified ✅')">Verify Certificate</button></div>
-<div class="cert"><h3>🏅 JavaScript Certificate</h3><p>By Infosys Springboard</p><img src="cert2.jpeg"><button class="btn" style="background:#EC4899;margin-top:10px;" onclick="alert('Certificate Verified ✅')">Verify Certificate</button></div>
-<div class="cert"><h3>🏅 DBMS Certificate</h3><p>By NPTEL / College</p><img src="cert3.jpeg"><button class="btn" style="background:#EC4899;margin-top:10px;" onclick="alert('Certificate Verified ✅')">Verify Certificate</button></div>
-<div class="cert"><h3>🏅 Python Certificate</h3><p>By HackerRank / Coursera</p><img src="cert4.jpeg"><button class="btn" style="background:#EC4899;margin-top:10px;" onclick="alert('Certificate Verified ✅')">Verify Certificate</button></div>
+<div class="card"><h2>🏆 My Certificates</h2><p>Meri Mehnat ke Certificates - Total 4!</p></div>
+<div class="cert"><h3>🏅 SAP S/4 HANA DEVELOPMENT</h3><p><b>DIVYANSHI PRIYA</b><br>01-02-2025 to 01-08-2025<br>Techno India University, West Bengal<br>Prof. Rajdeep Ghatak & Prof. Subharanjan Basu<br>SAP University Alliances</p><img src="cert1.jpeg"><button class="btn" style="background:#EC4899;margin-top:10px;" onclick="alert('Certificate Verified ✅ - SAP')">Verify Certificate</button></div>
+<div class="cert"><h3>🌿 JNCIA - Junos Associate</h3><p><b>DIVYANSHI PRIYA</b><br>Open Learning - Junos, Associate (JNCIA-Junos)<br>Juniper Networks<br>Date: 2 Nov 2023</p><img src="cert2.jpeg"><button class="btn" style="background:#84CC16;margin-top:10px;" onclick="alert('Certificate Verified ✅ - JNCIA')">Verify Certificate</button></div>
+<div class="cert"><h3>🌐 Getting Started with Networking</h3><p><b>DIVYANSHI PRIYA</b><br>Juniper Networks Education Services<br>Date: 1 Nov 2023</p><img src="cert3.jpeg"><button class="btn" style="background:#84CC16;margin-top:10px;" onclick="alert('Certificate Verified ✅ - Networking')">Verify Certificate</button></div>
+<div class="cert"><h3>🎓 Networking Virtual Internship - AICTE</h3><p><b>DIVYANSHI PRIYA</b><br>Techno India University, West Bengal<br>10 Weeks - Sep to Nov 2023<br>AICTE - EduSkills - NEAT<br>ID: be5d5386de34fd35a064329d68732000</p><img src="cert4.jpeg"><button class="btn" style="background:#1E3A8A;margin-top:10px;" onclick="alert('Certificate Verified ✅ - AICTE')">Verify Certificate</button></div>
 </div>
 
 <p style="text-align:center;color:#94A3B8;font-size:13px;">Made with ❤️ by Divyanshi Priya</p>
@@ -115,7 +134,12 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 <script>
 function show(id,btn){
 ['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11','p12'].forEach(x=>document.getElementById(x).classList.add('hidden'));
-document.getElementById(id).classList.remove('hidden');
+let el=document.getElementById(id);
+el.classList.remove('hidden');
+// Zoom-Out Effect - Har baar naya lagega!
+el.classList.remove('show-zoom');
+void el.offsetWidth;
+el.classList.add('show-zoom');
 document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
 btn.classList.add('active');
 window.scrollTo(0,0);
