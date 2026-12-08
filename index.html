@@ -16,7 +16,8 @@ body{background:#FDF4FF}
 .box{max-width:700px;margin:auto;padding:10px 16px 30px}
 .card{background:#fff;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px rgba(0,0,0,.06);text-align:center}
 .card p{color:#64748B;font-size:14px;margin-top:6px;line-height:1.6}
-input,select{width:100%;padding:12px;border-radius:12px;border:1px solid #E2E8F0;margin-bottom:10px;font-size:15px}
+input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #E2E8F0;margin-bottom:10px;font-size:15px}
+textarea{min-height:70px}
 .btn{background:#7C3AED;color:#fff;border:none;padding:12px 20px;border-radius:20px;font-weight:bold;cursor:pointer;width:100%}
 table{width:100%;background:#fff;border-radius:12px;overflow:hidden;border-collapse:collapse;margin-top:10px}
 th{background:#16A34A;color:#fff;padding:10px;font-size:13px;text-align:left}
@@ -31,6 +32,11 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 .del{background:#EF4444;color:#fff;border:none;padding:5px 10px;border-radius:8px;cursor:pointer}
 .cert{border:2px dashed #C084FC;border-radius:16px;padding:16px;margin-bottom:14px;background:#FDF4FF;text-align:center}
 .cert img{width:100%;border-radius:12px;margin-top:10px}
+.pill{background:#F3E8FF;padding:10px 12px;border-radius:12px;cursor:pointer;font-weight:bold;font-size:13px;text-align:left;margin-bottom:8px}
+.code{background:#1E293B;color:#4ADE80;padding:14px;border-radius:12px;text-align:left;font-family:monospace;font-size:13px;white-space:pre-wrap;margin-top:10px}
+.chat{height:220px;overflow-y:auto;border:1px solid #eee;border-radius:12px;padding:12px;margin-bottom:10px;background:#FFFBEB;text-align:left}
+.msg{padding:10px 12px;border-radius:14px;margin-bottom:8px;max-width:85%;font-size:14px}.user{background:#2563EB;color:#fff;margin-left:auto;text-align:right}.bot{background:#fff;border:1px solid #eee}
+.tag{display:inline-block;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:bold;margin:2px;background:#F3E8FF}
 </style>
 </head>
 <body>
@@ -49,6 +55,13 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 <button onclick="show('p10',this)">⚙️ OS Scheduling</button>
 <button onclick="show('p11',this)">🗄️ DBMS Database</button>
 <button onclick="show('p12',this)">🏆 Certificates</button>
+<button onclick="show('p13',this)">🌐 CN Networks</button>
+<button onclick="show('p14',this)">🧩 OOP</button>
+<button onclick="show('p15',this)">☕ Java</button>
+<button onclick="show('p16',this)">💻 C Language</button>
+<button onclick="show('p17',this)">🤖 NLP</button>
+<button onclick="show('p18',this)">🧠 ML Predictor</button>
+<button onclick="show('p19',this)">💬 AI Chatbot</button>
 </div>
 
 <div class="box">
@@ -90,6 +103,27 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 </div>
 </div>
 
+<!-- TODAY - P13 CN -->
+<div id="p13" class="hidden"><div class="card"><h2>🌐 CN - Computer Networks</h2><p>OSI Model + TCP vs UDP + IP Checker</p><br><div id="osiList"></div><p id="osiDetail" style="font-weight:bold;color:#2563EB;margin-top:10px;">Click a layer 👆</p></div><div class="card"><h2>TCP vs UDP</h2><table><tr><th>Feature</th><th>TCP</th><th>UDP</th></tr><tr><td>Reliable</td><td>Yes ✅</td><td>No ❌</td></tr><tr><td>Speed</td><td>Slow</td><td>Fast ⚡</td></tr><tr><td>Use</td><td>Web, Email</td><td>Video, Games</td></tr></table></div><div class="card"><h2>IP Checker</h2><input id="ipInput" placeholder="Enter IP - Eg: 192.168.1.1"><button class="btn" style="background:#2563EB" onclick="checkIP()">Check Class</button><p id="ipResult" style="font-weight:bold;margin-top:10px;"></p></div></div>
+
+<!-- TODAY - P14 OOP -->
+<div id="p14" class="hidden"><div class="card"><h2>🧩 OOP - 4 Pillars</h2><p>Encapsulation, Inheritance, Polymorphism, Abstraction</p><br><div id="pillars"></div><p id="pillarDetail" style="font-weight:bold;color:#EA580C;margin-top:10px;">Click any pillar 👆</p></div><div class="card"><h2>Create Object - Live Demo</h2><p>Class = Blueprint, Object = Real House</p><br><input id="oName" placeholder="Student Name"><input id="oCourse" placeholder="Course - BCA"><button class="btn" style="background:#EA580C" onclick="createObj()">Create Object ➕</button><div id="objList"></div></div><div class="card"><h2>Polymorphism Demo</h2><button class="btn" onclick="poly('Dog')">Dog Sound 🐶</button><br><br><button class="btn" style="background:#2563EB" onclick="poly('Cat')">Cat Sound 🐱</button><p id="polyResult" style="font-weight:bold;margin-top:12px;"></p></div></div>
+
+<!-- TODAY - P15 JAVA -->
+<div id="p15" class="hidden"><div class="card"><h2>☕ Java - Basics</h2><p>Core Java Programs + Live Demo</p><br><div id="javaQs"></div><div class="code" id="javaCode">Click a program above</div><p id="javaOut" style="font-weight:bold;margin-top:10px;color:#DC2626;"></p></div><div class="card"><h2>String Reverser</h2><input id="jStr" placeholder="Enter word - Eg: Divyanshi"><button class="btn" style="background:#DC2626" onclick="revStr()">Reverse String</button><p id="jRes" style="font-weight:bold;margin-top:10px;"></p></div><div class="card"><h2>Even / Odd Checker</h2><input id="jNum" type="number" placeholder="Enter number"><button class="btn" style="background:#2563EB" onclick="checkEven()">Check</button><p id="jEven" style="font-weight:bold;margin-top:10px;"></p></div></div>
+
+<!-- TODAY - P16 C -->
+<div id="p16" class="hidden"><div class="card"><h2>💻 C Language - Basics</h2><p>C - Mother of All Languages</p><br><div id="cQs"></div><div class="code" id="cCode">Click a program above</div><p id="cOut" style="font-weight:bold;margin-top:10px;color:#15803D;"></p></div><div class="card"><h2>Factorial Calculator</h2><input id="cNum" type="number" placeholder="Enter number - Eg: 5"><button class="btn" style="background:#15803D" onclick="cFact()">Calculate Factorial</button><p id="cFactRes" style="font-weight:bold;margin-top:10px;"></p></div><div class="card"><h2>Pointer Concept</h2><p style="text-align:left;">Variable = Box, Pointer = Address of Box<br><b>int a = 10;</b> - Box with value 10<br><b>int *p = &a;</b> - p stores address of a</p><br><button class="btn" style="background:#2563EB" onclick="showPointer()">Show Pointer Demo</button><p id="ptrRes" style="font-weight:bold;margin-top:10px;"></p></div></div>
+
+<!-- TODAY - P17 NLP -->
+<div id="p17" class="hidden"><div class="card"><h2>🤖 NLP - Sentiment Analyzer</h2><p>Natural Language Processing Project</p><br><textarea id="nlpText" placeholder="Type here - Eg: I love Infosys, interview was great!"></textarea><button class="btn" style="background:#9333EA" onclick="analyzeNLP()">Analyze Sentiment 🔍</button><p id="nlpResult" style="font-size:22px;font-weight:bold;margin-top:14px;"></p><p id="nlpScore" style="color:#64748B;"></p><div id="nlpTokens" style="margin-top:10px;"></div></div><div class="card"><h2>How NLP Works? - 3 Steps</h2><p style="text-align:left;"><b>1. Tokenization:</b> Sentence -> Words<br><b>2. Stop Words Removal:</b> Remove is, the, a, was<br><b>3. Sentiment Words:</b> love, great = Positive | bad, hate = Negative</p></div><div class="card"><h2>Try These</h2><button class="btn" style="background:#16A34A" onclick="tryNLP('I love this product, it is amazing and awesome!')">😍 Positive Example</button><br><br><button class="btn" style="background:#DC2626" onclick="tryNLP('I hate this, it is very bad and terrible!')">😡 Negative Example</button></div></div>
+
+<!-- TODAY - P18 ML -->
+<div id="p18" class="hidden"><div class="card"><h2>🧠 ML - Marks Predictor</h2><p>Machine Learning - Linear Regression</p><br><input type="range" id="hours" min="1" max="10" value="5" oninput="document.getElementById('hVal').innerText=this.value+' Hours';predictML()"><p style="font-size:22px;font-weight:bold;">📚 <span id="hVal">5 Hours</span></p><br><button class="btn" style="background:#2563EB" onclick="predictML()">Predict Marks 🎯</button><h2 id="mlResult" style="margin-top:14px;color:#2563EB;">Predicted Marks: 65 / 100</h2><p id="mlMsg" style="margin-top:10px;color:#64748B;"></p></div><div class="card"><h2>Training Data - ML Learned From This</h2><table><tr><th>Study Hours</th><th>Marks</th></tr><tr><td>1</td><td>25</td></tr><tr><td>3</td><td>45</td></tr><tr><td>5</td><td>65</td></tr><tr><td>7</td><td>82</td></tr><tr><td>10</td><td>95</td></tr></table><p style="text-align:left;margin-top:10px;"><b>Formula ML Learned:</b> Marks = (Hours x 8) + 25<br><b>Model Accuracy:</b> 92%</p></div><div class="card"><h2>How ML Works?</h2><p style="text-align:left;"><b>1. Training:</b> Give old data<br><b>2. Learning:</b> Find pattern / formula<br><b>3. Prediction:</b> Predict for new data<br><b>4. Testing:</b> Check accuracy</p></div></div>
+
+<!-- TODAY - P19 AI -->
+<div id="p19" class="hidden"><div class="card"><h2>💬 AI - Chatbot</h2><p>NLP + ML = AI</p><br><div class="chat" id="chatBox"><div class="msg bot">Hi! I am AI Bot 🤖<br>Ask me: hi, your name, project, infosys, bye</div></div><input id="chatInput" placeholder="Type here - Eg: hi" onkeypress="if(event.key==='Enter')sendChat()"><button class="btn" style="background:#EA580C" onclick="sendChat()">Send ➡️</button></div><div class="card"><p><b>How AI Works:</b> Input -> NLP Understands -> ML Decides -> AI Replies</p></div></div>
+
 <p style="text-align:center;color:#94A3B8;font-size:13px;">Made with ❤️ by Divyanshi Priya</p>
 </div>
 
@@ -110,13 +144,20 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 <li onclick="show('p10',document.querySelectorAll('.nav button')[9]);closeMenu()">• ⚙️ OS Scheduling</li>
 <li onclick="show('p11',document.querySelectorAll('.nav button')[10]);closeMenu()">• 🗄️ DBMS Database</li>
 <li onclick="show('p12',document.querySelectorAll('.nav button')[11]);closeMenu()">• 🏆 Certificates</li>
+<li onclick="show('p13',document.querySelectorAll('.nav button')[12]);closeMenu()">• 🌐 CN Networks</li>
+<li onclick="show('p14',document.querySelectorAll('.nav button')[13]);closeMenu()">• 🧩 OOP</li>
+<li onclick="show('p15',document.querySelectorAll('.nav button')[14]);closeMenu()">• ☕ Java</li>
+<li onclick="show('p16',document.querySelectorAll('.nav button')[15]);closeMenu()">• 💻 C Language</li>
+<li onclick="show('p17',document.querySelectorAll('.nav button')[16]);closeMenu()">• 🤖 NLP</li>
+<li onclick="show('p18',document.querySelectorAll('.nav button')[17]);closeMenu()">• 🧠 ML Predictor</li>
+<li onclick="show('p19',document.querySelectorAll('.nav button')[18]);closeMenu()">• 💬 AI Chatbot</li>
 </ul>
 <button onclick="closeMenu()" style="width:100%;background:#7C3AED;color:#fff;border:none;padding:10px;border-radius:20px;font-weight:bold;margin-top:8px;">Close ✖️</button>
 </div>
 
 <script>
 function show(id,btn){
-['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11','p12'].forEach(x=>document.getElementById(x).classList.add('hidden'));
+['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11','p12','p13','p14','p15','p16','p17','p18','p19'].forEach(x=>document.getElementById(x).classList.add('hidden'));
 document.getElementById(id).classList.remove('hidden');
 document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
 btn.classList.add('active');
@@ -151,6 +192,38 @@ function searchStudent(){let q=document.getElementById('searchDB').value.toLower
 drawDB();
 function openMenu(){ document.getElementById('floatMenu').style.display='block'; }
 function closeMenu(){ document.getElementById('floatMenu').style.display='none'; }
+// TODAY - CN
+let layers=[{name:"7. Application",detail:"User interface - HTTP, FTP, DNS"},{name:"6. Presentation",detail:"Data format, Encryption - SSL, JPEG"},{name:"5. Session",detail:"Connection start/end"},{name:"4. Transport",detail:"Reliable delivery - TCP, UDP"},{name:"3. Network",detail:"Routing - IP, Router"},{name:"2. Data Link",detail:"MAC Address - Switch"},{name:"1. Physical",detail:"Cables, Signals - Hub"}];
+document.getElementById('osiList').innerHTML=layers.map((l,i)=>`<div class="pill" onclick="showLayer(${i})">${l.name}</div>`).join('');
+function showLayer(i){document.getElementById('osiDetail').innerText=layers[i].name+" : "+layers[i].detail;}
+function checkIP(){let ip=document.getElementById('ipInput').value;if(!ip){alert('Enter IP');return;}let f=parseInt(ip.split('.')[0]);let cls=f<128?'Class A':f<192?'Class B':f<224?'Class C':'Class D/E';document.getElementById('ipResult').innerText='IP '+ip+' is '+cls;}
+// TODAY - OOP
+let pillars=[{name:"1. Encapsulation",detail:"Hiding data inside class. Example: private password."},{name:"2. Inheritance",detail:"Child gets properties from Parent. Animal -> Dog"},{name:"3. Polymorphism",detail:"Same function, different form. Dog barks, Cat meows."},{name:"4. Abstraction",detail:"Show only important details. Car - press accelerator."}];
+document.getElementById('pillars').innerHTML=pillars.map((p,i)=>`<div class="pill" onclick="showP(${i})">${p.name}</div>`).join('');
+function showP(i){document.getElementById('pillarDetail').innerText=pillars[i].detail;}
+function createObj(){let n=document.getElementById('oName').value,c=document.getElementById('oCourse').value||'BCA';if(!n){alert('Enter Name');return;}document.getElementById('objList').innerHTML+=`<div style="border:2px dashed #FB923C;border-radius:12px;padding:10px;margin-top:8px;"><b>Object Created ✅</b><br>Name: ${n}<br>Course: ${c}<br>Method: ${n}.study() = Studying...</div>`;document.getElementById('oName').value='';}
+function poly(a){document.getElementById('polyResult').innerText=a=='Dog'?'Dog says: Bhow Bhow! 🐶':'Cat says: Meow Meow! 🐱';}
+// TODAY - JAVA
+let programs=[{title:"1. Hello World",code:"class Main {\n  public static void main(String[] args){\n    System.out.println(\"Hello World\");\n  }\n}",out:"Output: Hello World"},{title:"2. Even Odd",code:"if(n % 2 == 0)\n  System.out.println(\"Even\");\nelse\n  System.out.println(\"Odd\");",out:"Logic: n % 2 == 0 means Even"},{title:"3. Factorial",code:"int fact=1;\nfor(int i=1;i<=5;i++)\n  fact = fact * i;\n// Output: 120",out:"Output: 120"},{title:"4. Class & Object",code:"class Student {\n  String name;\n  void study(){\n    System.out.println(name+\" is studying\");\n  }\n}",out:"Object: Student s = new Student();"}];
+document.getElementById('javaQs').innerHTML=programs.map((p,i)=>`<div class="pill" onclick="showJava(${i})">${p.title}</div>`).join('');
+function showJava(i){document.getElementById('javaCode').innerText=programs[i].code;document.getElementById('javaOut').innerText=programs[i].out;}
+function revStr(){let s=document.getElementById('jStr').value;if(!s){alert('Enter word');return;}document.getElementById('jRes').innerText='Reversed: '+s.split('').reverse().join('');}
+function checkEven(){let n=document.getElementById('jNum').value;if(n==''){alert('Enter number');return;}document.getElementById('jEven').innerText=n+' is '+(n%2==0?'Even ✅':'Odd ✅');}
+// TODAY - C
+let cPrograms=[{title:"1. Hello World",code:"#include <stdio.h>\nint main(){\n  printf(\"Hello World\");\n  return 0;\n}",out:"Output: Hello World"},{title:"2. Sum of Array",code:"int arr[5]={1,2,3,4,5};\nint sum=0;\nfor(int i=0;i<5;i++)\n  sum += arr[i];\n// Output: 15",out:"Output: Sum = 15"},{title:"3. Pointer",code:"int a=10;\nint *p=&a;\nprintf(\"%d\", *p);\n// Output: 10",out:"*p means value at address"},{title:"4. Function",code:"int add(int a,int b){\n  return a+b;\n}\nint main(){\n  printf(\"%d\", add(5,3));\n}",out:"Output: 8"}];
+document.getElementById('cQs').innerHTML=cPrograms.map((p,i)=>`<div class="pill" onclick="showC(${i})">${p.title}</div>`).join('');
+function showC(i){document.getElementById('cCode').innerText=cPrograms[i].code;document.getElementById('cOut').innerText=cPrograms[i].out;}
+function cFact(){let n=parseInt(document.getElementById('cNum').value);if(isNaN(n)){alert('Enter number');return;}let f=1;for(let i=1;i<=n;i++)f*=i;document.getElementById('cFactRes').innerText='Factorial of '+n+' = '+f;}
+function showPointer(){document.getElementById('ptrRes').innerText='a = 10, &a = 1000 (address), *p = 10 (value at address)';}
+// TODAY - NLP
+let pos=['love','great','amazing','awesome','happy','good','best','excellent','beautiful','nice','wonderful','fantastic'];
+let neg=['hate','bad','terrible','sad','awful','worst','poor','boring','angry','disappoint','ugly','horrible'];
+function tryNLP(t){document.getElementById('nlpText').value=t;analyzeNLP();}
+function analyzeNLP(){let txt=document.getElementById('nlpText').value.toLowerCase();if(!txt){alert('Type a sentence');return;}let tokens=txt.replace(/[^\w\s]/g,'').split(/\s+/);let stop=['is','the','a','an','was','it','this','very','and','i'];let clean=tokens.filter(w=>!stop.includes(w));let p=clean.filter(w=>pos.includes(w)).length;let n=clean.filter(w=>neg.includes(w)).length;let res=p>n?'😍 POSITIVE':n>p?'😡 NEGATIVE':'😐 NEUTRAL';document.getElementById('nlpResult').innerText=res;document.getElementById('nlpResult').style.color=p>n?'#16A34A':n>p?'#DC2626':'#64748B';document.getElementById('nlpScore').innerText='Positive: '+p+' | Negative: '+n+' | Tokens: '+clean.length;document.getElementById('nlpTokens').innerHTML='Tokens: '+clean.map(w=>`<span class="tag">${w}</span>`).join('');}
+// TODAY - ML
+function predictML(){let h=parseInt(document.getElementById('hours').value);let marks=Math.min(100,Math.round(h*8+25));document.getElementById('mlResult').innerText='Predicted Marks: '+marks+' / 100';document.getElementById('mlMsg').innerText=marks>=85?'Excellent! Keep it up! 🌟':marks>=60?'Good! Study a little more! 👍':'Need more practice! You can do it! 💪';}predictML();
+// TODAY - AI
+function sendChat(){let inp=document.getElementById('chatInput');let t=inp.value.toLowerCase();if(!t)return;let box=document.getElementById('chatBox');box.innerHTML+='<div class="msg user">'+inp.value+'</div>';let reply='I am still learning! Try: hi, project, infosys, bye';if(t.includes('hi')||t.includes('hello'))reply='Hello! 👋 How are you? How can I help you today?';else if(t.includes('name'))reply='My name is AI Bot, made by Divyanshi Priya! ✨';else if(t.includes('project'))reply='Divyanshi has 19 projects - DSA, OS, DBMS, CN, OOP, Java, C, NLP, ML, AI + 8 Web Projects! 🔥';else if(t.includes('infosys'))reply='Best of luck for Infosys Exam on 13 Dec! You will crack it! 💪';else if(t.includes('bye'))reply='Bye Bye! Take care! 👋';else if(t.includes('how are'))reply='I am great! Learning NLP and ML everyday! 😊';setTimeout(()=>{box.innerHTML+='<div class="msg bot">'+reply+'</div>';box.scrollTop=box.scrollHeight;},400);inp.value='';}
 </script>
 </body>
 </html>
