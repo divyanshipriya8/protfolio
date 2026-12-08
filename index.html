@@ -3,24 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Divyanshi Priya | All Projects Live V2</title>
+<title>Divyanshi Priya | All Projects Live</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
-body{background:#FFF6EC}
-body.dark{background:#0F172A;color:#fff}
-body.dark .card, body.dark .list, body.dark .nav button{background:#1E293B;color:#fff;border-color:#334155}
-body.dark .nav{background:#0F172A}
-.top{text-align:center;padding:25px 16px;background:linear-gradient(135deg,#FF7A00,#FF9A3D);color:#fff;border-radius:0 0 30px 30px}
+body{background:#FDF4FF}
+.top{text-align:center;padding:25px 16px;background:linear-gradient(135deg,#7C3AED,#EC4899,#F472B6);color:#fff;border-radius:0 0 30px 30px}
 .top img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid #fff}
 .top h1{margin-top:10px;font-size:30px}
-.nav{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;position:sticky;top:0;background:#FFF6EC;z-index:10}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;position:sticky;top:0;background:#FDF4FF;z-index:10}
 .nav button{white-space:nowrap;border:none;background:#fff;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
-.nav button.active{background:#FF7A00;color:#fff}
+.nav button.active{background:#7C3AED;color:#fff}
 .box{max-width:700px;margin:auto;padding:10px 16px 30px}
 .card{background:#fff;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px rgba(0,0,0,.06);text-align:center}
 .card p{color:#64748B;font-size:14px;margin-top:6px;line-height:1.6}
 input,select{width:100%;padding:12px;border-radius:12px;border:1px solid #E2E8F0;margin-bottom:10px;font-size:15px}
-.btn{background:#FF7A00;color:#fff;border:none;padding:12px 20px;border-radius:20px;font-weight:bold;cursor:pointer;width:100%}
+.btn{background:#7C3AED;color:#fff;border:none;padding:12px 20px;border-radius:20px;font-weight:bold;cursor:pointer;width:100%}
 table{width:100%;background:#fff;border-radius:12px;overflow:hidden;border-collapse:collapse;margin-top:10px}
 th{background:#16A34A;color:#fff;padding:10px;font-size:13px;text-align:left}
 td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
@@ -29,20 +26,17 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 .bar{height:10px;background:#E2E8F0;border-radius:10px;margin-top:6px;overflow:hidden}.fill{height:100%;background:#2563EB}
 .hidden{display:none}
 .list{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;text-align:left;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-.book{display:flex;gap:10px;align-items:center;background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;padding:12px;margin-bottom:10px;text-align:left}
-.small{padding:7px 14px;border:none;border-radius:20px;font-weight:bold;cursor:pointer;color:#fff;margin-left:auto;white-space:nowrap}
-.topbar{display:flex;gap:8px;max-width:700px;margin:12px auto 0;padding:0 16px}
+.dsa-bar{display:inline-block;background:#7C3AED;color:#fff;border-radius:8px 8px 0 0;margin:0 3px;vertical-align:bottom;text-align:center;font-size:12px;font-weight:bold}
+.gbox{background:#F59E0B;color:#fff;padding:10px 12px;border-radius:10px;font-weight:bold;text-align:center;display:inline-block;margin:3px}
+.del{background:#EF4444;color:#fff;border:none;padding:5px 10px;border-radius:8px;cursor:pointer}
+.cert{border:2px dashed #C084FC;border-radius:16px;padding:16px;margin-bottom:14px;background:#FDF4FF;text-align:center}
+.cert img{width:100%;border-radius:12px;margin-top:10px}
 </style>
 </head>
 <body>
-<div class="top"><img src="me.jpeg"><h1>Divyanshi Priya</h1><p>All 11 Projects - Live in One Place ✨ V2</p></div>
+<div class="top"><img src="me.jpeg"><h1>Divyanshi Priya</h1><p>All Projects + Certificates - Live in One Place ✨</p></div>
 
-<div class="topbar">
-<input id="search" placeholder="🔍 Search project - Eg: Library, Voting..." oninput="filterProjects()" style="margin:0">
-<button onclick="document.body.classList.toggle('dark')" style="padding:12px 16px;border:none;border-radius:12px;background:#111827;color:#fff;font-weight:bold;cursor:pointer;white-space:nowrap">🌙 Dark</button>
-</div>
-
-<div class="nav" id="navBar">
+<div class="nav">
 <button class="active" onclick="show('p1',this)">📚 PadhLeBhai</button>
 <button onclick="show('p2',this)">👶 Child Track</button>
 <button onclick="show('p3',this)">🌾 Krishi</button>
@@ -51,9 +45,10 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 <button onclick="show('p6',this)">🏠 Ghar Khoj</button>
 <button onclick="show('p7',this)">💼 Rojghar</button>
 <button onclick="show('p8',this)">🌿 Inventory</button>
-<button onclick="show('p9',this)">📚 Library</button>
-<button onclick="show('p10',this)">💰 Expense</button>
-<button onclick="show('p11',this)">🧠 Quiz</button>
+<button onclick="show('p9',this)">🔢 DSA Sorting</button>
+<button onclick="show('p10',this)">⚙️ OS Scheduling</button>
+<button onclick="show('p11',this)">🗄️ DBMS Database</button>
+<button onclick="show('p12',this)">🏆 Certificates</button>
 </div>
 
 <div class="box">
@@ -62,10 +57,10 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 
 <div id="p2" class="hidden"><div class="card"><h2>👶 Child Tracking</h2><p>Real-Time Location of Your Child</p><br><div style="font-size:50px;">📍</div><p><b>Location:</b> Rohtas, Bihar - Near School</p><p><b>Status:</b> <span style="color:#16A34A;font-weight:bold;">● Safe - In School</span></p><br><button class="btn" style="background:#F59E0B" onclick="alert('Alert Sent to Parents!')">🚨 SOS Alert</button></div></div>
 
-<div id="p3" class="hidden"><div class="card"><h2>🌾 Krishi Mitra</h2><p>World + India + State Mandi Price Compare. No Broker, Best Price!</p><select id="crop" onchange="changeCrop()"><option value="wheat">🌾 Wheat / Gehun</option><option value="rice">🍚 Rice / Dhaan</option><option value="potato">🥔 Potato / Aloo</option><option value="onion">🧅 Onion / Pyaaz</option></select><table><tr><th>Place</th><th>Price / Quintal</th></tr><tr><td>🌍 World</td><td id="world">₹2,850</td></tr><tr><td>🇮🇳 India</td><td id="india">₹2,425</td></tr><tr style="background:#DCFCE7"><td>🏆 Best State - Bihar</td><td id="best">₹2,600</td></tr></table><br><h3>👨‍🌾 Farmers Selling</h3><div class="list"><span style="font-size:32px;">👨‍🌾</span><div style="flex:1"><b>Ramesh - Rohtas</b><p style="font-size:13px;color:#64748B;">Wheat 50 Quintal - ₹2,600</p></div><button class="voteBtn" onclick="alert('Call: 98765 43210')">Call</button></div></div></div>
+<div id="p3" class="hidden"><div class="card"><h2>🌾 Krishi Mitra</h2><p>World + India + State Mandi Price Compare. No Broker, Best Price!</p><select id="crop" onchange="changeCrop()"><option value="wheat">🌾 Wheat / Gehun</option><option value="rice">🍚 Rice / Dhaan</option><option value="potato">🥔 Potato / Aloo</option><option value="onion">🧅 Onion / Pyaaz</option></select><table><tr><th>Place</th><th>Price / Quintal</th></tr><tr><td>🌍 World</td><td id="world">₹2,850</td></tr><tr><td>🇮🇳 India</td><td id="india">₹2,425</td></tr><tr style="background:#DCFCE7"><td>🏆 Best State - Bihar</td><td id="best">₹2,600</td></tr></table><br><h3>👨‍🌾 Farmers Selling</h3><div class="list"><span style="font-size:32px;">👨‍🌾</span><div style="flex:1"><b>Ramesh - Rohtas</b><p style="font-size:13px;color:#64748B;">Wheat 50 Quintal - ₹2,600</p></div><button class="voteBtn" onclick="alert('Call: 98765 43210')">Call</button></div><div class="list"><span style="font-size:32px;">👩‍🌾</span><div style="flex:1"><b>Sunita - Sasaram</b><p style="font-size:13px;color:#64748B;">Onion 20 Quintal - ₹2,800</p></div><button class="voteBtn" onclick="alert('Call: 98765 43211')">Call</button></div></div></div>
 
 <div id="p4" class="hidden">
-<div class="card" id="loginBox"><h2>🗳️ Online Voting</h2><p>Secure Voting with OTP + Live Counting</p><br><input id="voterId" placeholder="Enter Voter ID - Eg: ABC123"><button class="btn" style="background:#2563EB" onclick="sendOTP()">Send OTP →</button></div>
+<div class="card" id="loginBox"><h2>🗳️ Online Voting</h2><p>Secure Voting with OTP + Live Counting</p><br><input id="voterId" placeholder="Enter Voter ID - Eg: ABC123"><button class="btn" style="background:#2563EB" onclick="sendOTP()">Send OTP →</button><p style="font-size:12px;margin-top:8px;">Demo: Any ID works</p></div>
 <div class="card hidden" id="otpBox"><h2>📱 OTP Verification</h2><p>Demo OTP is <b style="color:#2563EB;">1234</b></p><br><input id="otpInput" placeholder="Enter OTP - 1234"><button class="btn" style="background:#2563EB" onclick="verifyOTP()">Verify & Vote →</button></div>
 <div class="hidden" id="voteBox"><div class="candidate"><span style="font-size:30px;">👨‍💼</span><div><b>Rahul Sharma</b><p style="font-size:13px;color:#64748B;">Party: Student Unity 📚</p></div><button class="voteBtn" onclick="vote('Rahul')">Vote</button></div><div class="candidate"><span style="font-size:30px;">👩‍💼</span><div><b>Priya Verma</b><p style="font-size:13px;color:#64748B;">Party: Youth Power 🌟</p></div><button class="voteBtn" onclick="vote('Priya')">Vote</button></div><div class="candidate"><span style="font-size:30px;">👨‍💼</span><div><b>Amit Kumar</b><p style="font-size:13px;color:#64748B;">Party: New India 🪷</p></div><button class="voteBtn" onclick="vote('Amit')">Vote</button></div></div>
 <div class="card hidden" id="resultBox"><h2>🎉 Vote Counted!</h2><br><div style="text-align:left;">Rahul - <span id="c1">45</span><div class="bar"><div class="fill" id="b1" style="width:45%"></div></div></div><br><div style="text-align:left;">Priya - <span id="c2">35</span><div class="bar"><div class="fill" id="b2" style="width:35%;background:#F97316"></div></div></div><br><div style="text-align:left;">Amit - <span id="c3">20</span><div class="bar"><div class="fill" id="b3" style="width:20%;background:#16A34A"></div></div></div><br><button class="btn" style="background:#16A34A" onclick="location.reload()">Vote Again</button></div>
@@ -77,33 +72,55 @@ td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
 
 <div id="p7" class="hidden"><div class="card"><h2>💼 Rojghar Saraa</h2><p>Local Jobs • Part-time • Internship • Sarkari Naukri</p></div><div class="list"><span style="font-size:32px;">🧑‍💻</span><div style="flex:1"><b>Data Entry - Work From Home</b><p style="font-size:13px;color:#64748B;">₹12,000 - ₹15,000 / month</p></div><button class="voteBtn" style="background:#EA580C" onclick="alert('Applied Successfully!')">Apply</button></div><div class="list"><span style="font-size:32px;">🏛️</span><div style="flex:1"><b>Sarkari Naukri - Bihar Police</b><p style="font-size:13px;color:#64748B;">19,900+ Posts</p></div><button class="voteBtn" style="background:#EA580C" onclick="alert('Check Official Site')">View</button></div></div>
 
-<div id="p8" class="hidden"><div class="card"><h2>🌿 Inventory Management</h2><p>SAP Project - Stock Track Karo Easily</p><br><input id="invSearch" placeholder="Search Item - Eg: Rice" oninput="checkStock()"><p id="invResult" style="font-weight:bold;color:#059669;">Stock: 120 Units Available</p><button class="btn" style="background:#059669" onclick="alert('Stock Updated!')">Check Stock</button></div></div>
+<div id="p8" class="hidden"><div class="card"><h2>🌿 Inventory Management</h2><p>SAP Project - Stock Track Karo Easily</p><br><input placeholder="Search Item - Eg: Rice"><button class="btn" style="background:#059669" onclick="alert('Stock: 120 Units Available')">Check Stock</button></div></div>
 
-<div id="p9" class="hidden">
-<div class="card"><h2>📚 Library Management</h2><p>DBMS Project - Books • Issue / Return • Fine<br><b>Tables:</b> Books(PK) | Students(PK) | Issue(FK)</p><br><input id="title" placeholder="Book Title - Eg: DBMS by Korth"><input id="author" placeholder="Author Name"><button class="btn" onclick="addBook()">Add Book to Database</button><br><br><input id="libSearch" placeholder="🔍 Search Book..." oninput="showBooks()"></div>
-<div class="card"><h2>📖 All Books in Database</h2><p>Total: <b id="total">3</b> | Issued: <b id="issued">0</b></p><br><div id="list"></div></div>
+<div id="p9" class="hidden"><div class="card"><h2>🔢 DSA - Sorting Visualizer</h2><p>Bubble Sort - Chhota se Bada Sort Karo</p><br><div id="dsaBars" style="height:120px;display:flex;align-items:flex-end;justify-content:center;"></div><p id="dsaInfo" style="font-weight:bold;margin-top:10px;"></p><br><button class="btn" style="background:#7C3AED" onclick="sortDSA()">Sort Karo ▶️</button><br><br><button class="btn" style="background:#fff;color:#7C3AED;border:1px solid #DDD6FE" onclick="randomDSA()">New Numbers 🔀</button><br><p style="text-align:left;"><b>Concept:</b> Bubble Sort me paas wale 2 numbers compare hote hain, bada wala aage chala jata hai.</p></div></div>
+
+<div id="p10" class="hidden"><div class="card"><h2>⚙️ OS - CPU Scheduling</h2><p>FCFS - Jo Pehle Aaya Wo Pehle Chalega</p><br><div id="ganttOS"></div><table><tr><th>Process</th><th>Burst Time</th><th>Waiting Time</th></tr><tbody id="tbodyOS"></tbody></table><p id="avgOS" style="font-weight:bold;margin-top:10px;"></p><br><button class="btn" style="background:#F59E0B" onclick="drawOS()">Calculate ▶️</button><br><br><button class="btn" style="background:#fff;color:#D97706;border:1px solid #FDE68A" onclick="randomOS()">New Random Processes 🔀</button></div></div>
+
+<div id="p11" class="hidden"><div class="card"><h2>🗄️ DBMS - Student Database</h2><p>CRUD - INSERT, SELECT, DELETE</p><br><input id="sname" placeholder="Student Name - jaise Divyanshi"><input id="sroll" placeholder="Roll No - jaise 101"><input id="scourse" placeholder="Course - jaise BCA"><button class="btn" style="background:#059669" onclick="addStudent()">Add Student ➕</button><input id="searchDB" placeholder="🔍 Search Name se..." onkeyup="searchStudent()" style="margin-top:10px;"><table><tr><th>Name</th><th>Roll</th><th>Course</th><th>Action</th></tr><tbody id="tbodyDB"></tbody></table><p id="countDB" style="font-weight:bold;margin-top:10px;"></p><p style="text-align:left;"><b>Primary Key:</b> Roll No - Har Student Alag</p></div></div>
+
+<div id="p12" class="hidden">
+<div class="card"><h2>🏆 My Certificates</h2><p>Meri Mehnat ke Certificates!</p></div>
+<div class="cert">
+<h3>🏅 SAP S/4 HANA DEVELOPMENT</h3>
+<p><b>DIVYANSHI PRIYA</b><br>01-02-2025 to 01-08-2025<br>Techno India University, West Bengal<br>Conducted by: Prof. Rajdeep Ghatak & Prof. Subharanjan Basu<br>SAP University Alliances</p>
+<img src="cert1.jpeg">
+<button class="btn" style="background:#EC4899;margin-top:10px;" onclick="alert('Certificate Verified ✅ - SAP S/4 HANA')">Verify Certificate</button>
+</div>
 </div>
 
-<div id="p10" class="hidden"><div class="card"><h2>💰 Expense Tracker - NEW</h2><p>Daily Kharcha Track Karo</p><br><input id="expName" placeholder="Kya kharcha? Eg: Chai"><input id="expAmt" type="number" placeholder="Amount - Eg: 50"><button class="btn" style="background:#7C3AED" onclick="addExpense()">Add Expense ➕</button><br><br><h3>Total Spent: ₹<span id="expTotal">0</span></h3><div id="expList" style="margin-top:12px;text-align:left;"></div></div></div>
+<p style="text-align:center;color:#94A3B8;font-size:13px;">Made with ❤️ by Divyanshi Priya</p>
+</div>
 
-<div id="p11" class="hidden"><div class="card"><h2>🧠 Quick Quiz - NEW</h2><p>HTML ka full form kya hai?</p><br><button class="btn" onclick="quizAns(false)">Hyper Text Markup Language</button><br><br><button class="btn" style="background:#2563EB" onclick="quizAns(true)">HyperText Markup Language</button><br><br><button class="btn" style="background:#DC2626" onclick="quizAns(false)">High Text Machine Language</button><p id="quizResult" style="margin-top:12px;font-weight:bold;"></p></div></div>
+<div id="floatBtn" onclick="openMenu()" style="position:fixed;bottom:20px;right:20px;background:#7C3AED;color:#fff;width:60px;height:60px;border-radius:50%;font-size:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(0,0,0,0.3);cursor:pointer;z-index:100;">☰</div>
 
-<p style="text-align:center;color:#94A3B8;font-size:13px;">Made with ❤️ by Divyanshi Priya - V2 Extended</p>
+<div id="floatMenu" style="display:none;position:fixed;bottom:90px;right:20px;background:#fff;border-radius:16px;padding:16px;width:260px;box-shadow:0 5px 20px rgba(0,0,0,0.25);z-index:100;max-height:400px;overflow-y:auto;">
+<h3 style="text-align:center;margin-bottom:10px;">✨ All Projects</h3>
+<ul style="list-style:none;line-height:2.2;font-size:14px;font-weight:bold;">
+<li onclick="show('p1',document.querySelectorAll('.nav button')[0]);closeMenu()">• 📚 PadhLeBhai</li>
+<li onclick="show('p2',document.querySelectorAll('.nav button')[1]);closeMenu()">• 👶 Child Track</li>
+<li onclick="show('p3',document.querySelectorAll('.nav button')[2]);closeMenu()">• 🌾 Krishi Mitra</li>
+<li onclick="show('p4',document.querySelectorAll('.nav button')[3]);closeMenu()">• 🗳️ Voting</li>
+<li onclick="show('p5',document.querySelectorAll('.nav button')[4]);closeMenu()">• 🩸 Womsar</li>
+<li onclick="show('p6',document.querySelectorAll('.nav button')[5]);closeMenu()">• 🏠 Ghar Khoj</li>
+<li onclick="show('p7',document.querySelectorAll('.nav button')[6]);closeMenu()">• 💼 Rojghar</li>
+<li onclick="show('p8',document.querySelectorAll('.nav button')[7]);closeMenu()">• 🌿 Inventory</li>
+<li onclick="show('p9',document.querySelectorAll('.nav button')[8]);closeMenu()">• 🔢 DSA Sorting</li>
+<li onclick="show('p10',document.querySelectorAll('.nav button')[9]);closeMenu()">• ⚙️ OS Scheduling</li>
+<li onclick="show('p11',document.querySelectorAll('.nav button')[10]);closeMenu()">• 🗄️ DBMS Database</li>
+<li onclick="show('p12',document.querySelectorAll('.nav button')[11]);closeMenu()">• 🏆 Certificates</li>
+</ul>
+<button onclick="closeMenu()" style="width:100%;background:#7C3AED;color:#fff;border:none;padding:10px;border-radius:20px;font-weight:bold;margin-top:8px;">Close ✖️</button>
 </div>
 
 <script>
 function show(id,btn){
-['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11'].forEach(x=>document.getElementById(x).classList.add('hidden'));
+['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11','p12'].forEach(x=>document.getElementById(x).classList.add('hidden'));
 document.getElementById(id).classList.remove('hidden');
 document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
 btn.classList.add('active');
 window.scrollTo(0,0);
-}
-function filterProjects(){
-let q=document.getElementById('search').value.toLowerCase();
-document.querySelectorAll('#navBar button').forEach(b=>{
-b.style.display = b.innerText.toLowerCase().includes(q) ? '' : 'none';
-});
 }
 function changeCrop(){
 let c=document.getElementById('crop').value;
@@ -117,53 +134,23 @@ let votes={Rahul:45,Priya:35,Amit:20};
 function sendOTP(){if(document.getElementById('voterId').value==''){alert('Enter Voter ID');return;}document.getElementById('loginBox').classList.add('hidden');document.getElementById('otpBox').classList.remove('hidden');}
 function verifyOTP(){if(document.getElementById('otpInput').value!='1234'){alert('Wrong OTP! Demo OTP is 1234');return;}document.getElementById('otpBox').classList.add('hidden');document.getElementById('voteBox').classList.remove('hidden');}
 function vote(n){votes[n]++;let t=votes.Rahul+votes.Priya+votes.Amit;document.getElementById('c1').innerText=votes.Rahul;document.getElementById('c2').innerText=votes.Priya;document.getElementById('c3').innerText=votes.Amit;document.getElementById('b1').style.width=(votes.Rahul/t*100)+'%';document.getElementById('b2').style.width=(votes.Priya/t*100)+'%';document.getElementById('b3').style.width=(votes.Amit/t*100)+'%';document.getElementById('voteBox').classList.add('hidden');document.getElementById('resultBox').classList.remove('hidden');}
-// Library with localStorage - Save rahega
-let books=JSON.parse(localStorage.getItem('myBooks')||'null')||[
-{title:"DBMS by Korth",author:"Korth",issued:false},
-{title:"Computer Networks",author:"Tanenbaum",issued:false},
-{title:"Java Programming",author:"Herbert Schildt",issued:false}
-];
-function saveBooks(){localStorage.setItem('myBooks',JSON.stringify(books));}
-function showBooks(){
-let q=(document.getElementById('libSearch')?.value||'').toLowerCase();
-let h="";let iss=0;
-books.forEach((b,i)=>{
-if(b.issued) iss++;
-if(q && !b.title.toLowerCase().includes(q) && !b.author.toLowerCase().includes(q)) return;
-h+=`<div class="book"><span style="font-size:30px;">📕</span><div><b>${b.title}</b><p style="font-size:13px;color:#64748B;">By ${b.author} • ${b.issued?'❌ Issued':'✅ Available'}</p></div><button class="small" style="background:${b.issued?'#DC2626':'#16A34A'}" onclick="toggleBook(${i})">${b.issued?'Return':'Issue'}</button><button class="small" style="background:#64748B;margin-left:6px;" onclick="deleteBook(${i})">Delete</button></div>`;
-});
-document.getElementById('list').innerHTML=h||'<p>No books found</p>';
-document.getElementById('total').innerText=books.length;
-document.getElementById('issued').innerText=iss;
-}
-function addBook(){
-let t=document.getElementById('title').value;
-if(t==''){alert('Enter Book Title');return;}
-books.push({title:t,author:document.getElementById('author').value||'Unknown',issued:false});
-saveBooks();
-document.getElementById('title').value='';document.getElementById('author').value='';
-alert('Book Added & Saved!');showBooks();
-}
-function toggleBook(i){books[i].issued=!books[i].issued;saveBooks();showBooks();}
-function deleteBook(i){if(confirm('Delete this book?')){books.splice(i,1);saveBooks();showBooks();}}
-function checkStock(){let v=document.getElementById('invSearch').value;document.getElementById('invResult').innerText = v ? v+' : Stock 85 Units Available' : 'Stock: 120 Units Available';}
-// Expense Tracker
-let expenses=JSON.parse(localStorage.getItem('myExp')||'[]');
-function renderExp(){
-let total=0;let h="";
-expenses.forEach((e,i)=>{total+=Number(e.amt);h+=`<div class="list"><span>💸</span><div style="flex:1"><b>${e.name}</b></div><b>₹${e.amt}</b><button class="small" style="background:#DC2626" onclick="delExp(${i})">X</button></div>`;});
-document.getElementById('expList').innerHTML=h;
-document.getElementById('expTotal').innerText=total;
-}
-function addExpense(){
-let n=document.getElementById('expName').value;let a=document.getElementById('expAmt').value;
-if(!n||!a){alert('Name + Amount dalo');return;}
-expenses.push({name:n,amt:a});localStorage.setItem('myExp',JSON.stringify(expenses));
-document.getElementById('expName').value='';document.getElementById('expAmt').value='';renderExp();
-}
-function delExp(i){expenses.splice(i,1);localStorage.setItem('myExp',JSON.stringify(expenses));renderExp();}
-function quizAns(ok){document.getElementById('quizResult').innerText = ok ? '✅ Correct! Sahi jawab!' : '❌ Galat! Try Again';document.getElementById('quizResult').style.color = ok ? 'green' : 'red';}
-showBooks();renderExp();
+let dsaArr=[45,20,80,10,60,35];
+function drawDSA(){document.getElementById('dsaBars').innerHTML=dsaArr.map(v=>`<div class="dsa-bar" style="height:${v+20}px;width:32px;line-height:${v+20}px;">${v}</div>`).join('');document.getElementById('dsaInfo').innerText='Array: ['+dsaArr.join(', ')+']';}
+function sortDSA(){dsaArr.sort((a,b)=>a-b);drawDSA();alert('Sorted Ho Gaya! ✅');}
+function randomDSA(){dsaArr=Array.from({length:6},()=>Math.floor(Math.random()*80)+10);drawDSA();}
+drawDSA();
+let procs=[{n:'P1',b:5},{n:'P2',b:3},{n:'P3',b:8},{n:'P4',b:2}];
+function drawOS(){let wt=0,total=0,html='',ghtml='';procs.forEach(p=>{html+=`<tr><td>${p.n}</td><td>${p.b}</td><td>${wt}</td></tr>`;ghtml+=`<div class="gbox">${p.n}<br><small>${wt}-${wt+p.b}</small></div>`;total+=wt;wt+=p.b;});document.getElementById('tbodyOS').innerHTML=html;document.getElementById('ganttOS').innerHTML=ghtml;document.getElementById('avgOS').innerText='Average Waiting Time: '+(total/procs.length).toFixed(2)+' ms';}
+function randomOS(){procs=['P1','P2','P3','P4'].map(n=>({n,b:Math.floor(Math.random()*8)+2}));drawOS();}
+drawOS();
+let students=[{name:'Divyanshi Priya',roll:'101',course:'BCA'},{name:'Anjali Singh',roll:'102',course:'BCA'}];
+function drawDB(){document.getElementById('tbodyDB').innerHTML=students.map((s,i)=>`<tr><td>${s.name}</td><td>${s.roll}</td><td>${s.course}</td><td><button class="del" onclick="delStudent(${i})">Delete</button></td></tr>`).join('');document.getElementById('countDB').innerText='Total Students: '+students.length;}
+function addStudent(){let n=document.getElementById('sname').value,r=document.getElementById('sroll').value,c=document.getElementById('scourse').value;if(!n||!r){alert('Naam aur Roll bharo!');return;}students.push({name:n,roll:r,course:c||'BCA'});document.getElementById('sname').value='';document.getElementById('sroll').value='';document.getElementById('scourse').value='';drawDB();alert('Student Added! ✅');}
+function delStudent(i){students.splice(i,1);drawDB();}
+function searchStudent(){let q=document.getElementById('searchDB').value.toLowerCase();let rows=document.querySelectorAll('#tbodyDB tr');students.forEach((s,i)=>{rows[i].style.display=s.name.toLowerCase().includes(q)?'':'none';});}
+drawDB();
+function openMenu(){ document.getElementById('floatMenu').style.display='block'; }
+function closeMenu(){ document.getElementById('floatMenu').style.display='none'; }
 </script>
 </body>
 </html>
