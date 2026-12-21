@@ -1,188 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Divyanshi Priya | All Projects Live</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divyanshi Priya | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
-body{background:#FDF4FF}
-.top{text-align:center;padding:25px 16px;background:linear-gradient(135deg,#7C3AED,#EC4899,#F472B6);color:#fff;border-radius:0 0 30px 30px}
-.top img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid #fff}
-.top h1{margin-top:10px;font-size:30px}
-.nav{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;position:sticky;top:0;background:#FDF4FF;z-index:10}
-.nav button{white-space:nowrap;border:none;background:#fff;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.08)}
-.nav button.active{background:#7C3AED;color:#fff}
-.box{max-width:700px;margin:auto;padding:10px 16px 30px}
-.card{background:#fff;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px rgba(0,0,0,.06);text-align:center}
-.card p{color:#64748B;font-size:14px;margin-top:6px;line-height:1.6}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #E2E8F0;margin-bottom:10px;font-size:15px}
-textarea{min-height:70px}
-.btn{background:#7C3AED;color:#fff;border:none;padding:12px 20px;border-radius:20px;font-weight:bold;cursor:pointer;width:100%}
-table{width:100%;background:#fff;border-radius:12px;overflow:hidden;border-collapse:collapse;margin-top:10px}
-th{background:#16A34A;color:#fff;padding:10px;font-size:13px;text-align:left}
-td{padding:10px;border-bottom:1px solid #F0FDF4;font-size:14px;text-align:left}
-.candidate{display:flex;gap:10px;align-items:center;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:12px;margin-bottom:10px;text-align:left}
-.voteBtn{background:#16A34A;color:#fff;border:none;padding:8px 16px;border-radius:20px;font-weight:bold;cursor:pointer;margin-left:auto}
-.bar{height:10px;background:#E2E8F0;border-radius:10px;margin-top:6px;overflow:hidden}.fill{height:100%;background:#2563EB}
-.hidden{display:none}
-.list{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;text-align:left;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-.dsa-bar{display:inline-block;background:#7C3AED;color:#fff;border-radius:8px 8px 0 0;margin:0 3px;vertical-align:bottom;text-align:center;font-size:12px;font-weight:bold}
-.gbox{background:#F59E0B;color:#fff;padding:10px 12px;border-radius:10px;font-weight:bold;text-align:center;display:inline-block;margin:3px}
-.del{background:#EF4444;color:#fff;border:none;padding:5px 10px;border-radius:8px;cursor:pointer}
-.cert{border:2px dashed #C084FC;border-radius:16px;padding:16px;margin-bottom:14px;background:#FDF4FF;text-align:center}
-.cert img{width:100%;border-radius:12px;margin-top:10px}
-.pill{background:#F3E8FF;padding:10px 12px;border-radius:12px;cursor:pointer;font-weight:bold;font-size:13px;text-align:left;margin-bottom:8px}
-.code{background:#1E293B;color:#4ADE80;padding:14px;border-radius:12px;text-align:left;font-family:monospace;font-size:13px;white-space:pre-wrap;margin-top:10px}
-.chat{height:220px;overflow-y:auto;border:1px solid #eee;border-radius:12px;padding:12px;margin-bottom:10px;background:#FFFBEB;text-align:left}
-.msg{padding:10px 12px;border-radius:14px;margin-bottom:8px;max-width:85%;font-size:14px}.user{background:#2563EB;color:#fff;margin-left:auto;text-align:right}.bot{background:#fff;border:1px solid #eee}
-.tag{display:inline-block;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:bold;margin:2px;background:#F3E8FF}
+:root{--bg:#f6f7fb;--ink:#1b1f3b;--soft:#555b7a;--accent:#3d42c4;--mark:#ffd84d;--line:#d8dbea;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#14172b;--ink:#eef0fb;--soft:#b0b5d4;--accent:#a5a9ff;--mark:#665200;--line:#30355a;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+.wrap{max-width:880px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+a{color:var(--accent);font-weight:600}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding-top:20px}
+header{display:flex;gap:32px;align-items:center;justify-content:space-between;padding:56px 0}
+h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:800}
+header p{max-width:32em;margin:16px 0;color:var(--soft)}
+header img{width:200px;height:240px;object-fit:cover;border-radius:100px 100px 12px 12px;border:6px solid var(--mark)}
+section{padding:36px 0;border-top:2px solid var(--line)}
+h2{font-size:1.9rem;margin-bottom:18px}
+h3{font-size:1.25rem}
+article{padding:18px 0;border-bottom:1px solid var(--line)}
+article p,.tag{color:var(--soft)}
+.featured{background:var(--mark);padding:24px;border-radius:12px;border:0}
+.featured p,.featured a{color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px}
+dt{font-weight:600;margin-top:10px}
+.cert{max-width:100%;border-radius:8px;margin-top:14px}
+footer{padding:32px 0;border-top:2px solid var(--line)}
+@media(max-width:600px){header{flex-direction:column-reverse;align-items:flex-start;padding:32px 0}}
 </style>
 </head>
 <body>
-<div class="top"><img src="me.jpeg"><h1>Divyanshi Priya</h1><p>All Projects + Certificates - Live in One Place ✨</p></div>
-<div class="nav">
-<button class="active" onclick="show('p1',this)">📚 PadhLeBhai</button>
-<button onclick="show('p2',this)">👶 Child Track</button>
-<button onclick="show('p3',this)">🌾 Krishi</button>
-<button onclick="show('p4',this)">🗳️ Voting</button>
-<button onclick="show('p5',this)">🩸 Womsar</button>
-<button onclick="show('p6',this)">🏠 Ghar Khoj</button>
-<button onclick="show('p7',this)">💼 Rojghar</button>
-<button onclick="show('p8',this)">🌿 Inventory</button>
-<button onclick="show('p9',this)">🔢 DSA Sorting</button>
-<button onclick="show('p10',this)">⚙️ OS Scheduling</button>
-<button onclick="show('p11',this)">🗄️ DBMS Database</button>
-<button onclick="show('p12',this)">🏆 Certificates</button>
-<button onclick="show('p13',this)">🌐 CN Networks</button>
-<button onclick="show('p14',this)">🧩 OOP</button>
-<button onclick="show('p15',this)">☕ Java</button>
-<button onclick="show('p16',this)">💻 C Language</button>
-<button onclick="show('p17',this)">🤖 NLP</button>
-<button onclick="show('p18',this)">🧠 ML Predictor</button>
-<button onclick="show('p19',this)">💬 AI Chatbot</button>
-<button onclick="show('p20',this)">🏭 Industrial AI</button>
+<div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificate">Certificate</a><a href="https://github.com/divyanshipriya8">GitHub</a></nav>
+<header>
+  <div>
+    <h1>Divyanshi Priya</h1>
+    <p>I build projects in Python and web technology around everyday problems, from factory sensor alerts to tools for farmers and students.</p>
+    <a href="demos.html">Try my live demos</a>
+  </div>
+  <img src="me.jpeg" alt="Photo of Divyanshi Priya">
+</header>
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="featured">
+    <h3>Industrial AI Platform</h3>
+    <p>Finds sudden jumps, averages, trends and percentage changes in factory sensor data, and raises an alert when a jump is too large. Built with Python and data analysis.</p>
+    <a href="https://github.com/divyanshipriya8/industrial-ai-platform">View code on GitHub</a>
+  </article>
+  <div class="cols">
+    <article><h3>Krishi Mitra</h3><p>A prototype that compares mandi prices and lists farmers’ produce, so they can sell without a broker.</p></article>
+    <article><h3>PadhLeBhai</h3><p>A study page offering free notes and certificates to students.</p></article>
+    <article><h3>Online Voting</h3><p>A demo of an OTP-based voting flow with a vote count.</p></article>
+    <article><h3>Sentiment Analyzer</h3><p>Splits a sentence into words, removes filler words and labels it positive or negative.</p></article>
+    <article><h3>Marks Predictor</h3><p>A linear regression demo that estimates marks from study hours.</p></article>
+    <article><h3>Ghar Khoj</h3><p>A prototype for finding rooms and PGs directly from owners.</p></article>
+  </div>
+</section>
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="cols">
+    <div><dt>Languages</dt><dd>Python, Java, C</dd></div>
+    <div><dt>Core subjects</dt><dd>Data structures, OOP, DBMS, operating systems, networks</dd></div>
+    <div><dt>Data and AI</dt><dd>Data analysis, machine learning basics, NLP basics</dd></div>
+    <div><dt>Tools</dt><dd>GitHub, SAP S/4HANA</dd></div>
+  </dl>
+</section>
+<section id="certificate">
+  <h2>Certificate</h2>
+  <h3>SAP S/4HANA Development</h3>
+  <p class="tag">Techno India University, West Bengal, February to August 2025</p>
+  <img class="cert" src="cert1.jpeg" alt="SAP S/4HANA Development certificate">
+</section>
+<footer>Find my work on <a href="https://github.com/divyanshipriya8">GitHub</a>.</footer>
 </div>
-<div class="box">
-<div id="p1"><div class="card"><h2>📚 PadhLeBhai</h2><p>Free Notes + Free Certificates for Students</p><br><select><option>Class 10 - Science Notes</option><option>Class 12 - Maths Notes</option><option>BCA - DBMS Notes</option></select><button class="btn" onclick="alert('Notes Download Started!')">Download Free Notes 📥</button></div></div>
-<div id="p2" class="hidden"><div class="card"><h2>👶 Child Tracking</h2><p>Real-Time Location of Your Child</p><br><div style="font-size:50px;">📍</div><p><b>Location:</b> Rohtas, Bihar - Near School</p><p><b>Status:</b> <span style="color:#16A34A;font-weight:bold;">● Safe - In School</span></p><br><button class="btn" style="background:#F59E0B" onclick="alert('Alert Sent to Parents!')">🚨 SOS Alert</button></div></div>
-<div id="p3" class="hidden"><div class="card"><h2>🌾 Krishi Mitra</h2><p>World + India + State Mandi Price Compare. No Broker, Best Price!</p><select id="crop" onchange="changeCrop()"><option value="wheat">🌾 Wheat / Gehun</option><option value="rice">🍚 Rice / Dhaan</option><option value="potato">🥔 Potato / Aloo</option><option value="onion">🧅 Onion / Pyaaz</option></select><table><tr><th>Place</th><th>Price / Quintal</th></tr><tr><td>🌍 World</td><td id="world">₹2,850</td></tr><tr><td>🇮🇳 India</td><td id="india">₹2,425</td></tr><tr style="background:#DCFCE7"><td>🏆 Best State - Bihar</td><td id="best">₹2,600</td></tr></table><br><h3>👨‍🌾 Farmers Selling</h3><div class="list"><span style="font-size:32px;">👨‍🌾</span><div style="flex:1"><b>Ramesh - Rohtas</b><p style="font-size:13px;color:#64748B;">Wheat 50 Quintal - ₹2,600</p></div><button class="voteBtn" onclick="alert('Call: 98765 43210')">Call</button></div><div class="list"><span style="font-size:32px;">👩‍🌾</span><div style="flex:1"><b>Sunita - Sasaram</b><p style="font-size:13px;color:#64748B;">Onion 20 Quintal - ₹2,800</p></div><button class="voteBtn" onclick="alert('Call: 98765 43211')">Call</button></div></div></div>
-<div id="p4" class="hidden">
-<div class="card" id="loginBox"><h2>🗳️ Online Voting</h2><p>Secure Voting with OTP + Live Counting</p><br><input id="voterId" placeholder="Enter Voter ID - Eg: ABC123"><button class="btn" style="background:#2563EB" onclick="sendOTP()">Send OTP →</button><p style="font-size:12px;margin-top:8px;">Demo: Any ID works</p></div>
-<div class="card hidden" id="otpBox"><h2>📱 OTP Verification</h2><p>Demo OTP is <b style="color:#2563EB;">1234</b></p><br><input id="otpInput" placeholder="Enter OTP - 1234"><button class="btn" style="background:#2563EB" onclick="verifyOTP()">Verify & Vote →</button></div>
-<div class="hidden" id="voteBox"><div class="candidate"><span style="font-size:30px;">👨‍💼</span><div><b>Rahul Sharma</b><p style="font-size:13px;color:#64748B;">Party: Student Unity 📚</p></div><button class="voteBtn" onclick="vote('Rahul')">Vote</button></div><div class="candidate"><span style="font-size:30px;">👩‍💼</span><div><b>Priya Verma</b><p style="font-size:13px;color:#64748B;">Party: Youth Power 🌟</p></div><button class="voteBtn" onclick="vote('Priya')">Vote</button></div><div class="candidate"><span style="font-size:30px;">👨‍💼</span><div><b>Amit Kumar</b><p style="font-size:13px;color:#64748B;">Party: New India 🪷</p></div><button class="voteBtn" onclick="vote('Amit')">Vote</button></div></div>
-<div class="card hidden" id="resultBox"><h2>🎉 Vote Counted!</h2><br><div style="text-align:left;">Rahul - <span id="c1">45</span><div class="bar"><div class="fill" id="b1" style="width:45%"></div></div></div><br><div style="text-align:left;">Priya - <span id="c2">35</span><div class="bar"><div class="fill" id="b2" style="width:35%;background:#F97316"></div></div></div><br><div style="text-align:left;">Amit - <span id="c3">20</span><div class="bar"><div class="fill" id="b3" style="width:20%;background:#16A34A"></div></div></div><br><button class="btn" style="background:#16A34A" onclick="location.reload()">Vote Again</button></div>
-</div>
-<div id="p5" class="hidden"><div class="card"><h2>🩸 Womsar - Blood & Tiffin</h2><p>Blood Donation + Tiffin Service</p><br><button class="btn" style="background:#DC2626" onclick="alert('Blood Donor Found Near You!')">Find Blood Donor 🩸</button><br><br><button class="btn" style="background:#F97316" onclick="alert('Tiffin Booked!')">Order Tiffin 🍱</button></div></div>
-<div id="p6" class="hidden"><div class="card"><h2>🏠 Ghar Khoj</h2><p>Rent House, Room, PG - No Broker, Direct Owner</p></div><div class="list"><span style="font-size:32px;">🏡</span><div style="flex:1"><b>2 BHK - Rohtas</b><p style="font-size:13px;color:#64748B;">₹8,000 / month • Near Station</p></div><button class="voteBtn" onclick="alert('Owner: 98765 43210')">Call</button></div><div class="list"><span style="font-size:32px;">🛏️</span><div style="flex:1"><b>PG Girls - Sasaram</b><p style="font-size:13px;color:#64748B;">₹3,500 / month • Food + WiFi</p></div><button class="voteBtn" onclick="alert('Owner: 98765 43210')">Call</button></div></div>
-<div id="p7" class="hidden"><div class="card"><h2>💼 Rojghar Saraa</h2><p>Local Jobs • Part-time • Internship • Sarkari Naukri</p></div><div class="list"><span style="font-size:32px;">🧑‍💻</span><div style="flex:1"><b>Data Entry - Work From Home</b><p style="font-size:13px;color:#64748B;">₹12,000 - ₹15,000 / month</p></div><button class="voteBtn" style="background:#EA580C" onclick="alert('Applied Successfully!')">Apply</button></div><div class="list"><span style="font-size:32px;">🏛️</span><div style="flex:1"><b>Sarkari Naukri - Bihar Police</b><p style="font-size:13px;color:#64748B;">19,900+ Posts</p></div><button class="voteBtn" style="background:#EA580C" onclick="alert('Check Official Site')">View</button></div></div>
-<div id="p8" class="hidden"><div class="card"><h2>🌿 Inventory Management</h2><p>SAP Project - Stock Track Karo Easily</p><br><input placeholder="Search Item - Eg: Rice"><button class="btn" style="background:#059669" onclick="alert('Stock: 120 Units Available')">Check Stock</button></div></div>
-<div id="p9" class="hidden"><div class="card"><h2>🔢 DSA - Sorting Visualizer</h2><p>Bubble Sort - Chhota se Bada Sort Karo</p><br><div id="dsaBars" style="height:120px;display:flex;align-items:flex-end;justify-content:center;"></div><p id="dsaInfo" style="font-weight:bold;margin-top:10px;"></p><br><button class="btn" style="background:#7C3AED" onclick="sortDSA()">Sort Karo ▶️</button><br><br><button class="btn" style="background:#fff;color:#7C3AED;border:1px solid #DDD6FE" onclick="randomDSA()">New Numbers 🔀</button><br><p style="text-align:left;"><b>Concept:</b> Bubble Sort me paas wale 2 numbers compare hote hain, bada wala aage chala jata hai.</p></div></div>
-<div id="p10" class="hidden"><div class="card"><h2>⚙️ OS - CPU Scheduling</h2><p>FCFS - Jo Pehle Aaya Wo Pehle Chalega</p><br><div id="ganttOS"></div><table><tr><th>Process</th><th>Burst Time</th><th>Waiting Time</th></tr><tbody id="tbodyOS"></tbody></table><p id="avgOS" style="font-weight:bold;margin-top:10px;"></p><br><button class="btn" style="background:#F59E0B" onclick="drawOS()">Calculate ▶️</button><br><br><button class="btn" style="background:#fff;color:#D97706;border:1px solid #FDE68A" onclick="randomOS()">New Random Processes 🔀</button></div></div>
-<div id="p11" class="hidden"><div class="card"><h2>🗄️ DBMS - Student Database</h2><p>CRUD - INSERT, SELECT, DELETE</p><br><input id="sname" placeholder="Student Name - jaise Divyanshi"><input id="sroll" placeholder="Roll No - jaise 101"><input id="scourse" placeholder="Course - jaise BCA"><button class="btn" style="background:#059669" onclick="addStudent()">Add Student ➕</button><input id="searchDB" placeholder="🔍 Search Name se..." onkeyup="searchStudent()" style="margin-top:10px;"><table><tr><th>Name</th><th>Roll</th><th>Course</th><th>Action</th></tr><tbody id="tbodyDB"></tbody></table><p id="countDB" style="font-weight:bold;margin-top:10px;"></p><p style="text-align:left;"><b>Primary Key:</b> Roll No - Har Student Alag</p></div></div>
-<div id="p12" class="hidden">
-<div class="card"><h2>🏆 My Certificates</h2><p>Meri Mehnat ke Certificates!</p></div>
-<div class="cert"><h3>🏅 SAP S/4 HANA DEVELOPMENT</h3><p><b>DIVYANSHI PRIYA</b><br>01-02-2025 to 01-08-2025<br>Techno India University, West Bengal<br>Conducted by: Prof. Rajdeep Ghatak & Prof. Subharanjan Basu<br>SAP University Alliances</p><img src="cert1.jpeg"><button class="btn" style="background:#EC4899;margin-top:10px;" onclick="alert('Certificate Verified ✅ - SAP S/4 HANA')">Verify Certificate</button></div>
-</div>
-<div id="p13" class="hidden"><div class="card"><h2>🌐 CN - Computer Networks</h2><p>OSI Model + TCP vs UDP + IP Checker</p><br><div id="osiList"></div><p id="osiDetail" style="font-weight:bold;color:#2563EB;margin-top:10px;">Click a layer 👆</p></div><div class="card"><h2>TCP vs UDP</h2><table><tr><th>Feature</th><th>TCP</th><th>UDP</th></tr><tr><td>Reliable</td><td>Yes ✅</td><td>No ❌</td></tr><tr><td>Speed</td><td>Slow</td><td>Fast ⚡</td></tr><tr><td>Use</td><td>Web, Email</td><td>Video, Games</td></tr></table></div><div class="card"><h2>IP Checker</h2><input id="ipInput" placeholder="Enter IP - Eg: 192.168.1.1"><button class="btn" style="background:#2563EB" onclick="checkIP()">Check Class</button><p id="ipResult" style="font-weight:bold;margin-top:10px;"></p></div></div>
-<div id="p14" class="hidden"><div class="card"><h2>🧩 OOP - 4 Pillars</h2><p>Encapsulation, Inheritance, Polymorphism, Abstraction</p><br><div id="pillars"></div><p id="pillarDetail" style="font-weight:bold;color:#EA580C;margin-top:10px;">Click any pillar 👆</p></div><div class="card"><h2>Create Object - Live Demo</h2><p>Class = Blueprint, Object = Real House</p><br><input id="oName" placeholder="Student Name"><input id="oCourse" placeholder="Course - BCA"><button class="btn" style="background:#EA580C" onclick="createObj()">Create Object ➕</button><div id="objList"></div></div><div class="card"><h2>Polymorphism Demo</h2><button class="btn" onclick="poly('Dog')">Dog Sound 🐶</button><br><br><button class="btn" style="background:#2563EB" onclick="poly('Cat')">Cat Sound 🐱</button><p id="polyResult" style="font-weight:bold;margin-top:12px;"></p></div></div>
-<div id="p15" class="hidden"><div class="card"><h2>☕ Java - Basics</h2><p>Core Java Programs + Live Demo</p><br><div id="javaQs"></div><div class="code" id="javaCode">Click a program above</div><p id="javaOut" style="font-weight:bold;margin-top:10px;color:#DC2626;"></p></div><div class="card"><h2>String Reverser</h2><input id="jStr" placeholder="Enter word - Eg: Divyanshi"><button class="btn" style="background:#DC2626" onclick="revStr()">Reverse String</button><p id="jRes" style="font-weight:bold;margin-top:10px;"></p></div><div class="card"><h2>Even / Odd Checker</h2><input id="jNum" type="number" placeholder="Enter number"><button class="btn" style="background:#2563EB" onclick="checkEven()">Check</button><p id="jEven" style="font-weight:bold;margin-top:10px;"></p></div></div>
-<div id="p16" class="hidden"><div class="card"><h2>💻 C Language - Basics</h2><p>C - Mother of All Languages</p><br><div id="cQs"></div><div class="code" id="cCode">Click a program above</div><p id="cOut" style="font-weight:bold;margin-top:10px;color:#15803D;"></p></div><div class="card"><h2>Factorial Calculator</h2><input id="cNum" type="number" placeholder="Enter number - Eg: 5"><button class="btn" style="background:#15803D" onclick="cFact()">Calculate Factorial</button><p id="cFactRes" style="font-weight:bold;margin-top:10px;"></p></div><div class="card"><h2>Pointer Concept</h2><p style="text-align:left;">Variable = Box, Pointer = Address of Box<br><b>int a = 10;</b> - Box with value 10<br><b>int *p = &a;</b> - p stores address of a</p><br><button class="btn" style="background:#2563EB" onclick="showPointer()">Show Pointer Demo</button><p id="ptrRes" style="font-weight:bold;margin-top:10px;"></p></div></div>
-<div id="p17" class="hidden"><div class="card"><h2>🤖 NLP - Sentiment Analyzer</h2><p>Natural Language Processing Project</p><br><textarea id="nlpText" placeholder="Type here - Eg: I love Infosys, interview was great!"></textarea><button class="btn" style="background:#9333EA" onclick="analyzeNLP()">Analyze Sentiment 🔍</button><p id="nlpResult" style="font-size:22px;font-weight:bold;margin-top:14px;"></p><p id="nlpScore" style="color:#64748B;"></p><div id="nlpTokens" style="margin-top:10px;"></div></div><div class="card"><h2>How NLP Works? - 3 Steps</h2><p style="text-align:left;"><b>1. Tokenization:</b> Sentence -> Words<br><b>2. Stop Words Removal:</b> Remove is, the, a, was<br><b>3. Sentiment Words:</b> love, great = Positive | bad, hate = Negative</p></div><div class="card"><h2>Try These</h2><button class="btn" style="background:#16A34A" onclick="tryNLP('I love this product, it is amazing and awesome!')">😍 Positive Example</button><br><br><button class="btn" style="background:#DC2626" onclick="tryNLP('I hate this, it is very bad and terrible!')">😡 Negative Example</button></div></div>
-<div id="p18" class="hidden"><div class="card"><h2>🧠 ML - Marks Predictor</h2><p>Machine Learning - Linear Regression</p><br><input type="range" id="hours" min="1" max="10" value="5" oninput="document.getElementById('hVal').innerText=this.value+' Hours';predictML()"><p style="font-size:22px;font-weight:bold;">📚 <span id="hVal">5 Hours</span></p><br><button class="btn" style="background:#2563EB" onclick="predictML()">Predict Marks 🎯</button><h2 id="mlResult" style="margin-top:14px;color:#2563EB;">Predicted Marks: 65 / 100</h2><p id="mlMsg" style="margin-top:10px;color:#64748B;"></p></div><div class="card"><h2>Training Data - ML Learned From This</h2><table><tr><th>Study Hours</th><th>Marks</th></tr><tr><td>1</td><td>25</td></tr><tr><td>3</td><td>45</td></tr><tr><td>5</td><td>65</td></tr><tr><td>7</td><td>82</td></tr><tr><td>10</td><td>95</td></tr></table><p style="text-align:left;margin-top:10px;"><b>Formula ML Learned:</b> Marks = (Hours x 8) + 25<br><b>Model Accuracy:</b> 92%</p></div><div class="card"><h2>How ML Works?</h2><p style="text-align:left;"><b>1. Training:</b> Give old data<br><b>2. Learning:</b> Find pattern / formula<br><b>3. Prediction:</b> Predict for new data<br><b>4. Testing:</b> Check accuracy</p></div></div>
-<div id="p19" class="hidden"><div class="card"><h2>💬 AI - Chatbot</h2><p>NLP + ML = AI</p><br><div class="chat" id="chatBox"><div class="msg bot">Hi! I am AI Bot 🤖<br>Ask me: hi, your name, project, infosys, bye</div></div><input id="chatInput" placeholder="Type here - Eg: hi" onkeypress="if(event.key==='Enter')sendChat()"><button class="btn" style="background:#EA580C" onclick="sendChat()">Send ➡️</button></div><div class="card"><p><b>How AI Works:</b> Input -> NLP Understands -> ML Decides -> AI Replies</p></div></div>
-<div id="p20" class="hidden"><div class="card"><h2>🏭 Industrial AI Platform</h2><p>Factory ke sensor data me achanak jump, average, trend aur percent change pakadne wala AI project. Zyada jump par alert bhi deta hai.</p><br><p><b>Skills:</b> Python • Data Analysis • GitHub</p><br><a href="https://github.com/divyanshipriya8/industrial-ai-platform" target="_blank"><button class="btn">GitHub Par Project Dekho</button></a></div></div>
-<p style="text-align:center;color:#94A3B8;font-size:13px;">Made with ❤️ by Divyanshi Priya</p>
-</div>
-<div id="floatBtn" onclick="openMenu()" style="position:fixed;bottom:20px;right:20px;background:#7C3AED;color:#fff;width:60px;height:60px;border-radius:50%;font-size:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(0,0,0,0.3);cursor:pointer;z-index:100;">☰</div>
-<div id="floatMenu" style="display:none;position:fixed;bottom:90px;right:20px;background:#fff;border-radius:16px;padding:16px;width:260px;box-shadow:0 5px 20px rgba(0,0,0,0.25);z-index:100;max-height:400px;overflow-y:auto;">
-<h3 style="text-align:center;margin-bottom:10px;">✨ All Projects</h3>
-<ul style="list-style:none;line-height:2.2;font-size:14px;font-weight:bold;">
-<li onclick="show('p1',document.querySelectorAll('.nav button')[0]);closeMenu()">• 📚 PadhLeBhai</li>
-<li onclick="show('p2',document.querySelectorAll('.nav button')[1]);closeMenu()">• 👶 Child Track</li>
-<li onclick="show('p3',document.querySelectorAll('.nav button')[2]);closeMenu()">• 🌾 Krishi Mitra</li>
-<li onclick="show('p4',document.querySelectorAll('.nav button')[3]);closeMenu()">• 🗳️ Voting</li>
-<li onclick="show('p5',document.querySelectorAll('.nav button')[4]);closeMenu()">• 🩸 Womsar</li>
-<li onclick="show('p6',document.querySelectorAll('.nav button')[5]);closeMenu()">• 🏠 Ghar Khoj</li>
-<li onclick="show('p7',document.querySelectorAll('.nav button')[6]);closeMenu()">• 💼 Rojghar</li>
-<li onclick="show('p8',document.querySelectorAll('.nav button')[7]);closeMenu()">• 🌿 Inventory</li>
-<li onclick="show('p9',document.querySelectorAll('.nav button')[8]);closeMenu()">• 🔢 DSA Sorting</li>
-<li onclick="show('p10',document.querySelectorAll('.nav button')[9]);closeMenu()">• ⚙️ OS Scheduling</li>
-<li onclick="show('p11',document.querySelectorAll('.nav button')[10]);closeMenu()">• 🗄️ DBMS Database</li>
-<li onclick="show('p12',document.querySelectorAll('.nav button')[11]);closeMenu()">• 🏆 Certificates</li>
-<li onclick="show('p13',document.querySelectorAll('.nav button')[12]);closeMenu()">• 🌐 CN Networks</li>
-<li onclick="show('p14',document.querySelectorAll('.nav button')[13]);closeMenu()">• 🧩 OOP</li>
-<li onclick="show('p15',document.querySelectorAll('.nav button')[14]);closeMenu()">• ☕ Java</li>
-<li onclick="show('p16',document.querySelectorAll('.nav button')[15]);closeMenu()">• 💻 C Language</li>
-<li onclick="show('p17',document.querySelectorAll('.nav button')[16]);closeMenu()">• 🤖 NLP</li>
-<li onclick="show('p18',document.querySelectorAll('.nav button')[17]);closeMenu()">• 🧠 ML Predictor</li>
-<li onclick="show('p19',document.querySelectorAll('.nav button')[18]);closeMenu()">• 💬 AI Chatbot</li>
-<li onclick="show('p20',document.querySelectorAll('.nav button')[19]);closeMenu()">• 🏭 Industrial AI</li>
-</ul>
-<button onclick="closeMenu()" style="width:100%;background:#7C3AED;color:#fff;border:none;padding:10px;border-radius:20px;font-weight:bold;margin-top:8px;">Close ✖️</button>
-</div>
-<script>
-function show(id,btn){
-['p1','p2','p3','p4','p5','p6','p7','p8','p9','p10','p11','p12','p13','p14','p15','p16','p17','p18','p19','p20'].forEach(x=>document.getElementById(x).classList.add('hidden'));
-document.getElementById(id).classList.remove('hidden');
-document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
-btn.classList.add('active');
-window.scrollTo(0,0);
-}
-function changeCrop(){
-let c=document.getElementById('crop').value;
-let w=document.getElementById('world'),i=document.getElementById('india'),b=document.getElementById('best');
-if(c=='wheat'){w.innerText='₹2,850';i.innerText='₹2,425';b.innerText='₹2,600'}
-if(c=='rice'){w.innerText='₹3,100';i.innerText='₹2,203';b.innerText='₹2,350'}
-if(c=='potato'){w.innerText='₹1,500';i.innerText='₹1,200';b.innerText='₹1,350'}
-if(c=='onion'){w.innerText='₹3,200';i.innerText='₹2,800';b.innerText='₹3,000'}
-}
-let votes={Rahul:45,Priya:35,Amit:20};
-function sendOTP(){if(document.getElementById('voterId').value==''){alert('Enter Voter ID');return;}document.getElementById('loginBox').classList.add('hidden');document.getElementById('otpBox').classList.remove('hidden');}
-function verifyOTP(){if(document.getElementById('otpInput').value!='1234'){alert('Wrong OTP! Demo OTP is 1234');return;}document.getElementById('otpBox').classList.add('hidden');document.getElementById('voteBox').classList.remove('hidden');}
-function vote(n){votes[n]++;let t=votes.Rahul+votes.Priya+votes.Amit;document.getElementById('c1').innerText=votes.Rahul;document.getElementById('c2').innerText=votes.Priya;document.getElementById('c3').innerText=votes.Amit;document.getElementById('b1').style.width=(votes.Rahul/t*100)+'%';document.getElementById('b2').style.width=(votes.Priya/t*100)+'%';document.getElementById('b3').style.width=(votes.Amit/t*100)+'%';document.getElementById('voteBox').classList.add('hidden');document.getElementById('resultBox').classList.remove('hidden');}
-let dsaArr=[45,20,80,10,60,35];
-function drawDSA(){document.getElementById('dsaBars').innerHTML=dsaArr.map(v=>`<div class="dsa-bar" style="height:${v+20}px;width:32px;line-height:${v+20}px;">${v}</div>`).join('');document.getElementById('dsaInfo').innerText='Array: ['+dsaArr.join(', ')+']';}
-function sortDSA(){dsaArr.sort((a,b)=>a-b);drawDSA();alert('Sorted Ho Gaya! ✅');}
-function randomDSA(){dsaArr=Array.from({length:6},()=>Math.floor(Math.random()*80)+10);drawDSA();}
-drawDSA();
-let procs=[{n:'P1',b:5},{n:'P2',b:3},{n:'P3',b:8},{n:'P4',b:2}];
-function drawOS(){let wt=0,total=0,html='',ghtml='';procs.forEach(p=>{html+=`<tr><td>${p.n}</td><td>${p.b}</td><td>${wt}</td></tr>`;ghtml+=`<div class="gbox">${p.n}<br><small>${wt}-${wt+p.b}</small></div>`;total+=wt;wt+=p.b;});document.getElementById('tbodyOS').innerHTML=html;document.getElementById('ganttOS').innerHTML=ghtml;document.getElementById('avgOS').innerText='Average Waiting Time: '+(total/procs.length).toFixed(2)+' ms';}
-function randomOS(){procs=['P1','P2','P3','P4'].map(n=>({n,b:Math.floor(Math.random()*8)+2}));drawOS();}
-drawOS();
-let students=[{name:'Divyanshi Priya',roll:'101',course:'BCA'},{name:'Anjali Singh',roll:'102',course:'BCA'}];
-function drawDB(){document.getElementById('tbodyDB').innerHTML=students.map((s,i)=>`<tr><td>${s.name}</td><td>${s.roll}</td><td>${s.course}</td><td><button class="del" onclick="delStudent(${i})">Delete</button></td></tr>`).join('');document.getElementById('countDB').innerText='Total Students: '+students.length;}
-function addStudent(){let n=document.getElementById('sname').value,r=document.getElementById('sroll').value,c=document.getElementById('scourse').value;if(!n||!r){alert('Naam aur Roll bharo!');return;}students.push({name:n,roll:r,course:c||'BCA'});document.getElementById('sname').value='';document.getElementById('sroll').value='';document.getElementById('scourse').value='';drawDB();alert('Student Added! ✅');}
-function delStudent(i){students.splice(i,1);drawDB();}
-function searchStudent(){let q=document.getElementById('searchDB').value.toLowerCase();let rows=document.querySelectorAll('#tbodyDB tr');students.forEach((s,i)=>{rows[i].style.display=s.name.toLowerCase().includes(q)?'':'none';});}
-drawDB();
-function openMenu(){ document.getElementById('floatMenu').style.display='block'; }
-function closeMenu(){ document.getElementById('floatMenu').style.display='none'; }
-let layers=[{name:"7. Application",detail:"User interface - HTTP, FTP, DNS"},{name:"6. Presentation",detail:"Data format, Encryption - SSL, JPEG"},{name:"5. Session",detail:"Connection start/end"},{name:"4. Transport",detail:"Reliable delivery - TCP, UDP"},{name:"3. Network",detail:"Routing - IP, Router"},{name:"2. Data Link",detail:"MAC Address - Switch"},{name:"1. Physical",detail:"Cables, Signals - Hub"}];
-document.getElementById('osiList').innerHTML=layers.map((l,i)=>`<div class="pill" onclick="showLayer(${i})">${l.name}</div>`).join('');
-function showLayer(i){document.getElementById('osiDetail').innerText=layers[i].name+" : "+layers[i].detail;}
-function checkIP(){let ip=document.getElementById('ipInput').value;if(!ip){alert('Enter IP');return;}let f=parseInt(ip.split('.')[0]);let cls=f<128?'Class A':f<192?'Class B':f<224?'Class C':'Class D/E';document.getElementById('ipResult').innerText='IP '+ip+' is '+cls;}
-let pillars=[{name:"1. Encapsulation",detail:"Hiding data inside class. Example: private password."},{name:"2. Inheritance",detail:"Child gets properties from Parent. Animal -> Dog"},{name:"3. Polymorphism",detail:"Same function, different form. Dog barks, Cat meows."},{name:"4. Abstraction",detail:"Show only important details. Car - press accelerator."}];
-document.getElementById('pillars').innerHTML=pillars.map((p,i)=>`<div class="pill" onclick="showP(${i})">${p.name}</div>`).join('');
-function showP(i){document.getElementById('pillarDetail').innerText=pillars[i].detail;}
-function createObj(){let n=document.getElementById('oName').value,c=document.getElementById('oCourse').value||'BCA';if(!n){alert('Enter Name');return;}document.getElementById('objList').innerHTML+=`<div style="border:2px dashed #FB923C;border-radius:12px;padding:10px;margin-top:8px;"><b>Object Created ✅</b><br>Name: ${n}<br>Course: ${c}<br>Method: ${n}.study() = Studying...</div>`;document.getElementById('oName').value='';}
-function poly(a){document.getElementById('polyResult').innerText=a=='Dog'?'Dog says: Bhow Bhow! 🐶':'Cat says: Meow Meow! 🐱';}
-let programs=[{title:"1. Hello World",code:"class Main {\n  public static void main(String[] args){\n    System.out.println(\"Hello World\");\n  }\n}",out:"Output: Hello World"},{title:"2. Even Odd",code:"if(n % 2 == 0)\n  System.out.println(\"Even\");\nelse\n  System.out.println(\"Odd\");",out:"Logic: n % 2 == 0 means Even"},{title:"3. Factorial",code:"int fact=1;\nfor(int i=1;i<=5;i++)\n  fact = fact * i;\n// Output: 120",out:"Output: 120"},{title:"4. Class & Object",code:"class Student {\n  String name;\n  void study(){\n    System.out.println(name+\" is studying\");\n  }\n}",out:"Object: Student s = new Student();"}];
-document.getElementById('javaQs').innerHTML=programs.map((p,i)=>`<div class="pill" onclick="showJava(${i})">${p.title}</div>`).join('');
-function showJava(i){document.getElementById('javaCode').innerText=programs[i].code;document.getElementById('javaOut').innerText=programs[i].out;}
-function revStr(){let s=document.getElementById('jStr').value;if(!s){alert('Enter word');return;}document.getElementById('jRes').innerText='Reversed: '+s.split('').reverse().join('');}
-function checkEven(){let n=document.getElementById('jNum').value;if(n==''){alert('Enter number');return;}document.getElementById('jEven').innerText=n+' is '+(n%2==0?'Even ✅':'Odd ✅');}
-let cPrograms=[{title:"1. Hello World",code:"#include <stdio.h>\nint main(){\n  printf(\"Hello World\");\n  return 0;\n}",out:"Output: Hello World"},{title:"2. Sum of Array",code:"int arr[5]={1,2,3,4,5};\nint sum=0;\nfor(int i=0;i<5;i++)\n  sum += arr[i];\n// Output: 15",out:"Output: Sum = 15"},{title:"3. Pointer",code:"int a=10;\nint *p=&a;\nprintf(\"%d\", *p);\n// Output: 10",out:"*p means value at address"},{title:"4. Function",code:"int add(int a,int b){\n  return a+b;\n}\nint main(){\n  printf(\"%d\", add(5,3));\n}",out:"Output: 8"}];
-document.getElementById('cQs').innerHTML=cPrograms.map((p,i)=>`<div class="pill" onclick="showC(${i})">${p.title}</div>`).join('');
-function showC(i){document.getElementById('cCode').innerText=cPrograms[i].code;document.getElementById('cOut').innerText=cPrograms[i].out;}
-function cFact(){let n=parseInt(document.getElementById('cNum').value);if(isNaN(n)){alert('Enter number');return;}let f=1;for(let i=1;i<=n;i++)f*=i;document.getElementById('cFactRes').innerText='Factorial of '+n+' = '+f;}
-function showPointer(){document.getElementById('ptrRes').innerText='a = 10, &a = 1000 (address), *p = 10 (value at address)';}
-let pos=['love','great','amazing','awesome','happy','good','best','excellent','beautiful','nice','wonderful','fantastic'];
-let neg=['hate','bad','terrible','sad','awful','worst','poor','boring','angry','disappoint','ugly','horrible'];
-function tryNLP(t){document.getElementById('nlpText').value=t;analyzeNLP();}
-function analyzeNLP(){let txt=document.getElementById('nlpText').value.toLowerCase();if(!txt){alert('Type a sentence');return;}let tokens=txt.replace(/[^\w\s]/g,'').split(/\s+/);let stop=['is','the','a','an','was','it','this','very','and','i'];let clean=tokens.filter(w=>!stop.includes(w));let p=clean.filter(w=>pos.includes(w)).length;let n=clean.filter(w=>neg.includes(w)).length;let res=p>n?'😍 POSITIVE':n>p?'😡 NEGATIVE':'😐 NEUTRAL';document.getElementById('nlpResult').innerText=res;document.getElementById('nlpResult').style.color=p>n?'#16A34A':n>p?'#DC2626':'#64748B';document.getElementById('nlpScore').innerText='Positive: '+p+' | Negative: '+n+' | Tokens: '+clean.length;document.getElementById('nlpTokens').innerHTML='Tokens: '+clean.map(w=>`<span class="tag">${w}</span>`).join('');}
-function predictML(){let h=parseInt(document.getElementById('hours').value);let marks=Math.min(100,Math.round(h*8+25));document.getElementById('mlResult').innerText='Predicted Marks: '+marks+' / 100';document.getElementById('mlMsg').innerText=marks>=85?'Excellent! Keep it up! 🌟':marks>=60?'Good! Study a little more! 👍':'Need more practice! You can do it! 💪';}predictML();
-function sendChat(){let inp=document.getElementById('chatInput');let t=inp.value.toLowerCase();if(!t)return;let box=document.getElementById('chatBox');box.innerHTML+='<div class="msg user">'+inp.value+'</div>';let reply='I am still learning! Try: hi, project, infosys, bye';if(t.includes('hi')||t.includes('hello'))reply='Hello! 👋 How are you? How can I help you today?';else if(t.includes('name'))reply='My name is AI Bot, made by Divyanshi Priya! ✨';else if(t.includes('project'))reply='Divyanshi has 20 projects - DSA, OS, DBMS, CN, OOP, Java, C, NLP, ML, AI, Industrial AI + 8 Web Projects! 🔥';else if(t.includes('infosys'))reply='Best of luck for Infosys Exam on 13 Dec! You will crack it! 💪';else if(t.includes('bye'))reply='Bye Bye! Take care! 👋';else if(t.includes('how are'))reply='I am great! Learning NLP and ML everyday! 😊';setTimeout(()=>{box.innerHTML+='<div class="msg bot">'+reply+'</div>';box.scrollTop=box.scrollHeight;},400);inp.value='';}
-</script>
 </body>
 </html>
