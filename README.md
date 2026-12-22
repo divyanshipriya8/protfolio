@@ -1,62 +1,44 @@
 # 👩‍💻 My Portfolio - Divyanshi Priya
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Portfolio-Live-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5" />
-  <img src="https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3" />
-  <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript" />
-</p>
+![Portfolio](https://img.shields.io/badge/Portfolio-Live-brightgreen)
+![HTML](https://img.shields.io/badge/HTML-orange)
+![CSS](https://img.shields.io/badge/CSS-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
 
-> Hi, I'm Divyanshi! This is my personal portfolio - My story, my skills, and my projects.
+> Hi, I'm Divyanshi! This is my personal portfolio. My story, my skills, and my projects.
 
----
+## 🌐 Live Portfolio
+https://divyanshipriya8.github.io/protfolio/
 
-### ✨ What You Will Find Inside?
-
-- 👩‍💻 About Me
+## ✨ What You Will Find Inside
+- 👩 About Me
 - 🚀 My Projects
 - 🛠️ My Skills
-- 📫 How To Contact Me
+- 🏅 My Certificate
+- 📬 How to Contact Me
 
----
+## 🚀 My Projects
 
-### 🚀 My Projects
+| Project | What Is It? | Live Demo |
+| --- | --- | --- |
+| 🏭 Industrial AI Platform | Factory sensor alerts with live charts | [Open](https://industrial-ai-platform-omega.vercel.app) |
+| ⚙️ Machine Failure Prediction | Predicts machine failure risk percentage | [Open](https://machine-failure-prediction-phi.vercel.app) |
+| 🌾 Krishi Mitra | Mandi prices for farmers, no broker | - |
+| 📚 PadhLeBhai | Free notes and certificates for students | - |
+| 🗳️ Online Voting | OTP based voting with live count | - |
+| 💬 Sentiment Analyzer | Labels a sentence positive or negative | - |
+| 🎯 Marks Predictor | Estimates marks from study hours | - |
+| 🏠 Ghar Khoj | Rooms and PGs directly from owners | - |
 
-| Project | What Is It? |
-| --- | --- |
-| 📚 PadhLeBhai | Free Notes + Certificate |
-| 🖥️ My Mini Computer | Mini computer in browser |
-| 💰 Expense Tracker | Track your money |
-| 🎉 My Fun World | Fun + Coding |
+## 🛠️ My Skills
+- 💻 **Languages:** Python, Java, C
+- 📖 **Core subjects:** Data structures, OOP, DBMS, operating systems, networks
+- 🤖 **Data and AI:** Data analysis, machine learning basics, NLP basics
+- 🧰 **Tools:** GitHub, Vercel, SAP S/4HANA
 
----
+## 🏅 Certificate
+SAP S/4HANA Development, Techno India University, West Bengal
 
-### 🛠️ My Skills
-
-- HTML
-- CSS
-- JavaScript
-- GitHub
-- Website Design
-
----
-
-### 🎯 My Dream
-
-> Har student ko free me padhna + certificate mile!
-> That's why I made PadhLeBhai.
-
----
-
-### 📫 Connect With Me
-
-- Instagram - @universebird3
-- GitHub - divyanshipriya8
-
----
-
-### 👩‍💻 Created By
-
-**Divyanshi Priya**
-From Bihar, India
-Founder - PadhLeBhai
+## 📬 How to Contact Me
+- 🐙 GitHub: https://github.com/divyanshipriya8
+- 🌐 Portfolio: https://divyanshipriya8.github.io/protfolio/
