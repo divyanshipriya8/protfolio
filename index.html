@@ -25,8 +25,9 @@ h2{font-size:1.9rem;margin-bottom:18px}
 h3{font-size:1.25rem}
 article{padding:18px 0;border-bottom:1px solid var(--line)}
 article p,.tag{color:var(--soft)}
-.featured{background:var(--mark);padding:24px;border-radius:12px;border:0}
+.featured{background:var(--mark);padding:24px;border-radius:12px;border:0;margin-bottom:18px}
 .featured p,.featured a{color:var(--ink)}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px}
 dt{font-weight:600;margin-top:10px}
 .cert{max-width:100%;border-radius:8px;margin-top:14px}
@@ -50,7 +51,18 @@ footer{padding:32px 0;border-top:2px solid var(--line)}
   <article class="featured">
     <h3>Industrial AI Platform</h3>
     <p>Finds sudden jumps, averages, trends and percentage changes in factory sensor data, and raises an alert when a jump is too large. Built with Python and data analysis.</p>
-    <a href="https://github.com/divyanshipriya8/industrial-ai-platform">View code on GitHub</a>
+    <div class="links">
+      <a href="https://industrial-ai-platform-omega.vercel.app" target="_blank">Live Demo →</a>
+      <a href="https://github.com/divyanshipriya8/industrial-ai-platform">View code on GitHub</a>
+    </div>
+  </article>
+  <article class="featured">
+    <h3>Machine Failure Prediction</h3>
+    <p>Predicts the risk of a machine failing from temperature, vibration, pressure and running hours, and shows a live failure risk percentage with alerts.</p>
+    <div class="links">
+      <a href="https://machine-failure-prediction-phi.vercel.app" target="_blank">Live Demo →</a>
+      <a href="https://github.com/divyanshipriya8/machine-failure-prediction">View code on GitHub</a>
+    </div>
   </article>
   <div class="cols">
     <article><h3>Krishi Mitra</h3><p>A prototype that compares mandi prices and lists farmers’ produce, so they can sell without a broker.</p></article>
@@ -67,7 +79,7 @@ footer{padding:32px 0;border-top:2px solid var(--line)}
     <div><dt>Languages</dt><dd>Python, Java, C</dd></div>
     <div><dt>Core subjects</dt><dd>Data structures, OOP, DBMS, operating systems, networks</dd></div>
     <div><dt>Data and AI</dt><dd>Data analysis, machine learning basics, NLP basics</dd></div>
-    <div><dt>Tools</dt><dd>GitHub, SAP S/4HANA</dd></div>
+    <div><dt>Tools</dt><dd>GitHub, Vercel, SAP S/4HANA</dd></div>
   </dl>
 </section>
 <section id="certificate">
