@@ -4,91 +4,137 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Divyanshi Priya | Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7fb;--ink:#1b1f3b;--soft:#555b7a;--accent:#3d42c4;--mark:#ffd84d;--line:#d8dbea;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#14172b;--ink:#eef0fb;--soft:#b0b5d4;--accent:#a5a9ff;--mark:#665200;--line:#30355a;color-scheme:dark}}
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1b1f3b;--soft:#555b7a;--accent:#3d42c4;--mark:#ffd84d;--line:#d8dbea;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#14172b;--card:#1e2242;--ink:#eef0fb;--soft:#b0b5d4;--accent:#a5a9ff;--mark:#ffd84d;--line:#30355a;color-scheme:dark}}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
-.wrap{max-width:880px;margin:auto;padding:0 20px}
+.wrap{max-width:920px;margin:auto;padding:0 20px}
 h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
-a{color:var(--accent);font-weight:600}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+a{color:var(--accent);font-weight:600;text-decoration:none}
 nav{display:flex;gap:20px;flex-wrap:wrap;padding-top:20px}
 header{display:flex;gap:32px;align-items:center;justify-content:space-between;padding:56px 0}
 h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:800}
+.badge{display:inline-block;background:var(--mark);color:#1b1f3b;padding:4px 12px;border-radius:99px;font-weight:700;font-size:.85rem;margin-bottom:14px}
 header p{max-width:32em;margin:16px 0;color:var(--soft)}
 header img{width:200px;height:240px;object-fit:cover;border-radius:100px 100px 12px 12px;border:6px solid var(--mark)}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+.stat b{display:block;font-size:1.3rem}
+.stat span{color:var(--soft);font-size:.85rem}
 section{padding:36px 0;border-top:2px solid var(--line)}
 h2{font-size:1.9rem;margin-bottom:18px}
 h3{font-size:1.25rem}
-article{padding:18px 0;border-bottom:1px solid var(--line)}
-article p,.tag{color:var(--soft)}
-.featured{background:var(--mark);padding:24px;border-radius:12px;border:0;margin-bottom:18px}
-.featured p,.featured a{color:var(--ink)}
-.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px}
-dt{font-weight:600;margin-top:10px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px;transition:.25s}
+article:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.14)}
+article p{color:var(--soft)}
+.featured{background:linear-gradient(135deg,#ffd84d,#ffb703);color:#1b1f3b;border:0}
+.featured p,.featured li{color:#3a3f66}
+.icon{font-size:2rem}
+ul{margin:10px 0 4px 18px;color:var(--soft)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.tag{background:rgba(61,66,196,.12);padding:3px 10px;border-radius:99px;font-size:.8rem;font-weight:700}
+.featured .tag{background:rgba(255,255,255,.55)}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.btn{background:#1b1f3b;color:#fff!important;padding:9px 18px;border-radius:99px}
+.btn2{background:#fff;color:#1b1f3b!important;padding:9px 18px;border-radius:99px;border:1px solid #1b1f3b}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.cols article{margin:0}
+dt{font-weight:700;margin-top:10px}
 .cert{max-width:100%;border-radius:8px;margin-top:14px}
 footer{padding:32px 0;border-top:2px solid var(--line)}
+.reveal{opacity:0;transform:translateY(24px);transition:.6s}
+.reveal.show{opacity:1;transform:none}
 @media(max-width:600px){header{flex-direction:column-reverse;align-items:flex-start;padding:32px 0}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificate">Certificate</a><a href="https://github.com/divyanshipriya8">GitHub</a></nav>
+<nav><a href="#projects">🚀 Projects</a><a href="#skills">🛠️ Skills</a><a href="#certificate">🏅 Certificate</a><a href="https://github.com/divyanshipriya8">🐙 GitHub</a></nav>
 <header>
   <div>
+    <span class="badge">👋 Hello, I am</span>
     <h1>Divyanshi Priya</h1>
     <p>I build projects in Python and web technology around everyday problems, from factory sensor alerts to tools for farmers and students.</p>
-    <a href="demos.html">Try my live demos</a>
+    <div class="links"><a class="btn" href="#projects">🚀 See my projects</a><a class="btn2" href="demos.html">▶️ Try live demos</a></div>
+    <div class="stats">
+      <div class="stat"><b>8+</b><span>Projects built</span></div>
+      <div class="stat"><b>2</b><span>Live AI demos</span></div>
+      <div class="stat"><b>3</b><span>Languages</span></div>
+    </div>
   </div>
   <img src="me.jpeg" alt="Photo of Divyanshi Priya">
 </header>
+
 <section id="projects">
-  <h2>Projects</h2>
-  <article class="featured">
+  <h2>🚀 Projects</h2>
+
+  <article class="featured reveal">
+    <div class="icon">🏭</div>
     <h3>Industrial AI Platform</h3>
-    <p>Finds sudden jumps, averages, trends and percentage changes in factory sensor data, and raises an alert when a jump is too large. Built with Python and data analysis.</p>
+    <p>Factory sensor data ko samajhta hai aur danger se pehle alert deta hai.</p>
+    <ul>
+      <li>📈 Sudden jumps, average aur trend pakadta hai</li>
+      <li>🚨 Jump zyada bada ho to turant alert</li>
+      <li>📊 Live graph ke saath dashboard</li>
+    </ul>
+    <div class="tags"><span class="tag">🐍 Python</span><span class="tag">📊 Data Analysis</span><span class="tag">🟢 Live</span></div>
     <div class="links">
-      <a href="https://industrial-ai-platform-omega.vercel.app" target="_blank">Live Demo →</a>
-      <a href="https://github.com/divyanshipriya8/industrial-ai-platform">View code on GitHub</a>
+      <a class="btn" href="https://industrial-ai-platform-omega.vercel.app" target="_blank">▶️ Live Demo</a>
+      <a class="btn2" href="https://github.com/divyanshipriya8/industrial-ai-platform">🐙 View Code</a>
     </div>
   </article>
-  <article class="featured">
+
+  <article class="featured reveal">
+    <div class="icon">⚙️</div>
     <h3>Machine Failure Prediction</h3>
-    <p>Predicts the risk of a machine failing from temperature, vibration, pressure and running hours, and shows a live failure risk percentage with alerts.</p>
+    <p>Machine kharab hone se pehle bata deta hai ki risk kitna hai.</p>
+    <ul>
+      <li>🌡️ Temperature, vibration, pressure check karta hai</li>
+      <li>⏱️ Running hours ke hisaab se risk badhta hai</li>
+      <li>🔴 Live failure risk percentage dikhata hai</li>
+    </ul>
+    <div class="tags"><span class="tag">🐍 Python</span><span class="tag">🤖 Machine Learning</span><span class="tag">🟢 Live</span></div>
     <div class="links">
-      <a href="https://machine-failure-prediction-phi.vercel.app" target="_blank">Live Demo →</a>
-      <a href="https://github.com/divyanshipriya8/machine-failure-prediction">View code on GitHub</a>
+      <a class="btn" href="https://machine-failure-prediction-phi.vercel.app" target="_blank">▶️ Live Demo</a>
+      <a class="btn2" href="https://github.com/divyanshipriya8/machine-failure-prediction">🐙 View Code</a>
     </div>
   </article>
+
   <div class="cols">
-    <article><h3>Krishi Mitra</h3><p>A prototype that compares mandi prices and lists farmers’ produce, so they can sell without a broker.</p></article>
-    <article><h3>PadhLeBhai</h3><p>A study page offering free notes and certificates to students.</p></article>
-    <article><h3>Online Voting</h3><p>A demo of an OTP-based voting flow with a vote count.</p></article>
-    <article><h3>Sentiment Analyzer</h3><p>Splits a sentence into words, removes filler words and labels it positive or negative.</p></article>
-    <article><h3>Marks Predictor</h3><p>A linear regression demo that estimates marks from study hours.</p></article>
-    <article><h3>Ghar Khoj</h3><p>A prototype for finding rooms and PGs directly from owners.</p></article>
+    <article class="reveal"><div class="icon">🌾</div><h3>Krishi Mitra</h3><p>Mandi prices compare karke kisaan bina broker ke bech sakta hai.</p></article>
+    <article class="reveal"><div class="icon">📚</div><h3>PadhLeBhai</h3><p>Students ke liye free notes aur certificates.</p></article>
+    <article class="reveal"><div class="icon">🗳️</div><h3>Online Voting</h3><p>OTP based voting flow with live vote count.</p></article>
+    <article class="reveal"><div class="icon">💬</div><h3>Sentiment Analyzer</h3><p>Sentence ko positive ya negative batata hai.</p></article>
+    <article class="reveal"><div class="icon">🎯</div><h3>Marks Predictor</h3><p>Study hours se marks estimate karta hai.</p></article>
+    <article class="reveal"><div class="icon">🏠</div><h3>Ghar Khoj</h3><p>Room aur PG seedha owner se dhundho.</p></article>
   </div>
 </section>
+
 <section id="skills">
-  <h2>Skills</h2>
+  <h2>🛠️ Skills</h2>
   <dl class="cols">
-    <div><dt>Languages</dt><dd>Python, Java, C</dd></div>
-    <div><dt>Core subjects</dt><dd>Data structures, OOP, DBMS, operating systems, networks</dd></div>
-    <div><dt>Data and AI</dt><dd>Data analysis, machine learning basics, NLP basics</dd></div>
-    <div><dt>Tools</dt><dd>GitHub, Vercel, SAP S/4HANA</dd></div>
+    <div><dt>💻 Languages</dt><dd>Python, Java, C</dd></div>
+    <div><dt>📖 Core subjects</dt><dd>Data structures, OOP, DBMS, operating systems, networks</dd></div>
+    <div><dt>🤖 Data and AI</dt><dd>Data analysis, machine learning basics, NLP basics</dd></div>
+    <div><dt>🧰 Tools</dt><dd>GitHub, Vercel, SAP S/4HANA</dd></div>
   </dl>
 </section>
+
 <section id="certificate">
-  <h2>Certificate</h2>
+  <h2>🏅 Certificate</h2>
   <h3>SAP S/4HANA Development</h3>
-  <p class="tag">Techno India University, West Bengal, February to August 2025</p>
+  <p>Techno India University, West Bengal, February to August 2025</p>
   <img class="cert" src="cert1.jpeg" alt="SAP S/4HANA Development certificate">
 </section>
-<footer>Find my work on <a href="https://github.com/divyanshipriya8">GitHub</a>.</footer>
+
+<footer>🐙 Find my work on <a href="https://github.com/divyanshipriya8">GitHub</a></footer>
 </div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')}));
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
