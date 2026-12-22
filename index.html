@@ -43,7 +43,7 @@ ul{margin:10px 0 4px 18px;color:var(--soft)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .cols article{margin:0}
 dt{font-weight:700;margin-top:10px}
-.cert{max-width:100%;border-radius:8px;margin-top:14px}
+.cert{width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:14px;border:1px solid var(--line)}
 footer{padding:32px 0;border-top:2px solid var(--line)}
 .reveal{opacity:0;transform:translateY(24px);transition:.6s}
 .reveal.show{opacity:1;transform:none}
@@ -52,7 +52,7 @@ footer{padding:32px 0;border-top:2px solid var(--line)}
 </head>
 <body>
 <div class="wrap">
-<nav><a href="#projects">🚀 Projects</a><a href="#skills">🛠️ Skills</a><a href="#certificate">🏅 Certificate</a><a href="https://github.com/divyanshipriya8">🐙 GitHub</a></nav>
+<nav><a href="#projects">🚀 Projects</a><a href="#skills">🛠️ Skills</a><a href="#certificates">🏅 Certificates</a><a href="https://github.com/divyanshipriya8">🐙 GitHub</a></nav>
 <header>
   <div>
     <span class="badge">👋 Hello, I am</span>
@@ -62,6 +62,7 @@ footer{padding:32px 0;border-top:2px solid var(--line)}
     <div class="stats">
       <div class="stat"><b>8+</b><span>Projects built</span></div>
       <div class="stat"><b>2</b><span>Live AI demos</span></div>
+      <div class="stat"><b>6</b><span>Certificates</span></div>
       <div class="stat"><b>3</b><span>Languages</span></div>
     </div>
   </div>
@@ -123,11 +124,40 @@ footer{padding:32px 0;border-top:2px solid var(--line)}
   </dl>
 </section>
 
-<section id="certificate">
-  <h2>🏅 Certificate</h2>
-  <h3>SAP S/4HANA Development</h3>
-  <p>Techno India University, West Bengal, February to August 2025</p>
-  <img class="cert" src="cert1.jpeg" alt="SAP S/4HANA Development certificate">
+<section id="certificates">
+  <h2>🏅 Certificates</h2>
+  <div class="cols">
+    <article class="reveal">
+      <a href="certificate%201.jpeg" target="_blank"><img class="cert" src="certificate%201.jpeg" alt="Networking Virtual Internship certificate"></a>
+      <h3>Networking Virtual Internship</h3>
+      <p>AICTE and Juniper Networks<br>October to December 2023</p>
+    </article>
+    <article class="reveal">
+      <a href="certificate%202.jpeg" target="_blank"><img class="cert" src="certificate%202.jpeg" alt="Getting Started with Networking certificate"></a>
+      <h3>Getting Started with Networking</h3>
+      <p>Juniper Networks<br>1 November 2023</p>
+    </article>
+    <article class="reveal">
+      <a href="certificate%203.jpeg" target="_blank"><img class="cert" src="certificate%203.jpeg" alt="JNCIA-Junos certificate"></a>
+      <h3>Junos, Associate (JNCIA-Junos)</h3>
+      <p>Juniper Networks<br>2 November 2023</p>
+    </article>
+    <article class="reveal">
+      <a href="certificate%204.jpeg" target="_blank"><img class="cert" src="certificate%204.jpeg" alt="SAP S/4HANA Development certificate"></a>
+      <h3>SAP S/4HANA Development</h3>
+      <p>SAP University Alliances, Techno India University<br>February to August 2025</p>
+    </article>
+    <article class="reveal">
+      <a href="certificate%205.jpeg" target="_blank"><img class="cert" src="certificate%205.jpeg" alt="Yuva AI for All certificate"></a>
+      <h3>Yuva AI for All</h3>
+      <p>IndiaAI and Nasscom FutureSkills Prime<br>12 December 2026</p>
+    </article>
+    <article class="reveal">
+      <a href="certificate%206.jpeg" target="_blank"><img class="cert" src="certificate%206.jpeg" alt="Introduction to Generative AI badge"></a>
+      <h3>Introduction to Generative AI</h3>
+      <p>Google Cloud<br>Completion Badge</p>
+    </article>
+  </div>
 </section>
 
 <footer>🐙 Find my work on <a href="https://github.com/divyanshipriya8">GitHub</a></footer>
